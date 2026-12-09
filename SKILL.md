@@ -81,7 +81,11 @@
 
 - Re-read this skill before the next LinkedIn post, and update it when a lesson in the references file is not yet in the main rules above.
 
-## Available connectors
+## Keep it on GitHub
+
+- Mirror this skill to the public repo `vbkotecha/linkedin-posts-tradedvc` on `main`: `SKILL.md`, `skill.yaml`, `references/lessons-dec09.md`.
+- Push an update to GitHub every time this skill changes, using the GitHub connector snapshot push (record the commit SHA in the adjacent `.muse-github-snapshot-sync.json` file). Do not push local sync metadata.
+- The repo also contains an empty auto-generated `README.md` from initialization — leave it alone.
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
