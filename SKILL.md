@@ -17,6 +17,7 @@
 - Treat any screenshot or image the user sends as reference only, never as the post image, unless the user explicitly says post the screenshot.
 
 - Show the exact draft text to the user and get approval before you post or schedule it.
+- Do not ask whether to draft a post — when a fresh topic is reported, draft it (with cover) and show it to the user.
 
 ## Build the cover in code
 
@@ -53,6 +54,7 @@
 - Send the user only the live LinkedIn link after a post goes out, with no extra summary.
 
 - Delete a post at once when the user asks, verify the link then shows post not found, and do not repost it with the same wrong image.
+- If a scheduled post is missed or fails to publish, retry it once immediately in a fresh browser session — check Gmail for any LinkedIn verification code (search `in:anywhere from:security-noreply@linkedin.com`, the code does arrive in vbkotecha@gmail.com even when a run claims it didn't) and pass the protected code reference to the browser. If the retry also fails, flag the miss to the user plainly with the reason — never stay silent about a missed post. Dec 9 example: Tesla failed at 12:30pm PT on a code step, retry at 12:34pm PT succeeded at 12:39pm PT with no code asked.
 
 ## Keep the cadence and the timing
 
