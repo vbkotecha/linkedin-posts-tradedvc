@@ -1,0 +1,15 @@
+name: "linkedin_posts_tradedvc"
+title: "LinkedIn Posts with TradedVC Covers"
+description: "Draft original LinkedIn posts from Flor and Ruben topics and YC launches, build a TradedVC style cover in code, post through the browser, and learn from each post's performance."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: "Each new LinkedIn post follows the draft, cover, posting and learning rules in this skill, with no repeated screenshot, copy, spacing or tagging mistake from a previous run."
+    window_days: 30
+  needs_review: false
+  rationale: "Captures the Dec 9 2026 workflow that produced the Theta and Symbolic World Models posts, including the screenshot mistake and its correction, so later runs reuse the verified cover template and posting rules instead of relearning them."
+  review_after: 2027-01-09T00:00:00.000000+00:00

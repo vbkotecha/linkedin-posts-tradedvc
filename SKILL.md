@@ -1,0 +1,100 @@
+# LinkedIn Posts with TradedVC Covers
+
+## Draft the post
+
+- Write original words in the user's software factory voice, never copy another creator's post word for word.
+
+- Take only the topic and the structure from Guillermo Flor and Ruben Dominguez Ibar, plus YC launches the user points to.
+
+- Use the Flor structure for every draft, with a big news hook first, a short plain English takeaway, a numbered breakdown of three to four points, and a question at the end.
+
+- Keep the draft short but not too short, easily understandable, and tied to the user's angle on infra, automation and software factories.
+
+- Verify every number against the source page or screenshot before you quote it, and flag numbers that come only from the company itself as company reported and not independently reproduced.
+
+- Record accuracy flags in the drafts file when a source does not support a figure in the draft.
+
+- Treat any screenshot or image the user sends as reference only, never as the post image, unless the user explicitly says post the screenshot.
+
+- Show the exact draft text to the user and get approval before you post or schedule it.
+
+## Build the cover in code
+
+- Build the cover with `~/workspace/goals/linkedin-branding-and-content/files/build_cover.py`, never with the image generator and never as a webpage screenshot.
+
+- Use a full bleed real photo as the background, tinted with the brand colour at 0.32 and brightened to 0.85, with a black fade from 58 percent down for the headline.
+
+- Never use a flat solid colour background and never add abstract decoration such as dots, diamonds or plus marks.
+
+- Put a real company logo lockup at the top left in white, and move it to the top right when a rectangular inset sits at the top left.
+
+- Render an official SVG logo with cairosvg in `~/workspace/.venv-rembg/bin/python` and recolour dark fills to white before you use it.
+
+- Remove the founder portrait background with rembg u2netp, place the huge cutout off centre, and let it overlap the insets.
+
+- Add one rectangular inset and one large lime ring circle with radius 120 to 150, each holding a real photo or a real data chart, never a generated image.
+
+- Set the headline in Inter weight 900 at 124px with tracking minus 3 and line height 0.98, with the company name and the key figure in lime, and the subhead in Inter weight 600 at 40px.
+
+- Leave out any kicker line and any investor or sponsor footer, since those marks belong to other brands and not to the user.
+
+- Show the finished cover to the user and wait for approval before you post it.
+
+## Post through the browser
+
+- Post only through the browser signed in as the user, since no LinkedIn scheduler is connected for this lane.
+
+- Type the approved text paragraph by paragraph, pressing Enter twice at each paragraph break, because pasting collapses the blank lines between paragraphs.
+
+- Tag companies mentioned in the post as linked company mentions, and never tag a person.
+
+- Publish to Anyone for global visibility, then open the live post page and verify the text, the blank lines, the company tag and the cover image.
+
+- Send the user only the live LinkedIn link after a post goes out, with no extra summary.
+
+- Delete a post at once when the user asks, verify the link then shows post not found, and do not repost it with the same wrong image.
+
+## Keep the cadence and the timing
+
+- Freshness wins over spacing. Post numerous times per day when the content is fresh, even if that breaks the old 3x/week / 24h-apart rule.
+- Never post a batch all at once. Space approved posts throughout the day, one at a time, and verify each live post before starting the next one. One browser posting task at a time.
+- Give every scheduling time in Pacific time, never in IST.
+- Post fresh news the same day when the user asks for it, even if that breaks the normal spacing, and say plainly that it does.
+
+## Monitor for fresh topics
+
+- Check LinkedIn every 2 hours via the cron `linkedin-fresh-check` (goal-owned, LinkedIn branding and content): Guillermo Flor, Rubén Domínguez Ibar, and Y Combinator, read-only, signed in as the user.
+- US companies only. Exclude Nubank (Brazilian) and any non-US company. Skip the Amazon $100 AI notetaking device entirely.
+- Exclude anything already posted or drafted — check `linkedin-drafts-dec09-batch.md`, `linkedin-drafts-dec09-us6.md`, and the seen-list at `workspace/goals/linkedin-branding-and-content/hidden_files/linkedin-seen-posts.md` first, and append every new URL reported there.
+- Never copy a post word-for-word; report topic, hook and key facts only, and never post automatically from a check. Drafts need the user's approval first.
+- Stay silent when a check finds nothing new. Report a sign-in/code failure once, and do not retry it in the same run.
+
+## Learn from each post
+
+- Record the live URL, the format, the cover, the posting time and the first engagement numbers in the goal workspace after every post.
+
+- Compare formats at the end of the week, such as with image, text only and with cover, and report the winner and the loser on views and content interactions.
+
+- Add every new mistake to `references/lessons-dec09.md` in this skill, with the date, what went wrong and the rule that now prevents it.
+
+- Change the cover template, the headline style or the timing only after a comparison shows a clear result, and keep the change in this skill so the next run starts from it.
+
+- Re-read this skill before the next LinkedIn post, and update it when a lesson in the references file is not yet in the main rules above.
+
+## Available connectors
+
+- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## Websites
+
+- [LinkedIn](https://www.linkedin.com/) for posting, tagging companies and checking a live post. Carry the exact approved text, the cover file path and the company to tag into the browser task and verify all of them on the live post page.
+
+- [NeoCognition](https://neocognition.io/) for the official logo and company background when a NeoCognition post needs assets.
+
+## Alternatives for better results
+
+- Post text only when no approved cover is ready and the news must go out the same day, rather than delaying for an image.
+
+- Use a real data chart as an inset when the headline number is the story, and keep the chart labels large enough to read at post size.
