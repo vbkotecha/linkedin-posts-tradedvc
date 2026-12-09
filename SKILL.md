@@ -69,6 +69,12 @@
 - Never copy a post word-for-word; report topic, hook and key facts only, and never post automatically from a check. Drafts need the user's approval first.
 - Stay silent when a check finds nothing new. Report a sign-in/code failure once, and do not retry it in the same run.
 
+## Vary the formats
+
+- Rotate formats across posts so the end-of-week comparison has real data: code-built cover, real screenshot, text-only, repost with an original take, and video only when clip material exists.
+- A repost is a repost plus a short original take in the user's voice, never a bare reshare and never a copy of the original post.
+- Compare every format at the end of the week on views and content interactions, and report the winner and loser per format.
+
 ## Learn from each post
 
 - Record the live URL, the format, the cover, the posting time and the first engagement numbers in the goal workspace after every post.
