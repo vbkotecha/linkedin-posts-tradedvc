@@ -13,7 +13,9 @@
 
 - Lead with the news, not the setup. The first line must work on its own — LinkedIn truncates after about two lines.
 - Model hook (Dec 8 abc conjecture post, 1,639 impressions, best recent post): "BREAKING: An Anthropic mathematician says he used Claude to crack the abc conjecture." Anatomy: urgency marker + named actor + surprising concrete claim + real stakes (a famous unsolved problem).
-- Use BREAKING only when the news is genuinely breaking or a first-ever — a launch, a raise, a first. Never on evergreen or opinion posts; overusing it kills it.
+- Use BREAKING only for genuinely shocking hard news. Rubén used it 2x in his last 15 own posts (both Nvidia surprises — Jensen's $1 salary, $20.25M interim-CEO pay). Rare, about 1 in 7 posts.
+- JUST IN is for a fresh drop or just-published resource — Rubén used it once ("JUST IN: 161 startups raising right now, in one sheet (with every pitch deck)"). 🚨 is occasional, for a big reveal or number.
+- Default is no marker at all. Most of Rubén's posts open plain — a quote, a stat, a list, a plain statement. The fact itself is the hook. Never put BREAKING or JUST IN on a post that isn't that kind of news.
 - Every hook is one sentence with a named actor, a concrete surprising claim, and the stakes. No throat-clearing, no generic setup.
 - Keep the whole post short when the hook carries it — the abc post was about 120 words.
 - Hedge a big unverified claim at the end, not the start — the abc post closed "If even part of this holds up, which field do you think AI rewrites next after number theory?"
