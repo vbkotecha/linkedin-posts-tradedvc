@@ -9,6 +9,15 @@
 
 - Use the Flor structure for every draft, with a big news hook first, a short plain English takeaway, a numbered breakdown of three to four points, and a question at the end.
 
+## Hooks
+
+- Lead with the news, not the setup. The first line must work on its own — LinkedIn truncates after about two lines.
+- Model hook (Dec 8 abc conjecture post, 1,639 impressions, best recent post): "BREAKING: An Anthropic mathematician says he used Claude to crack the abc conjecture." Anatomy: urgency marker + named actor + surprising concrete claim + real stakes (a famous unsolved problem).
+- Use BREAKING only when the news is genuinely breaking or a first-ever — a launch, a raise, a first. Never on evergreen or opinion posts; overusing it kills it.
+- Every hook is one sentence with a named actor, a concrete surprising claim, and the stakes. No throat-clearing, no generic setup.
+- Keep the whole post short when the hook carries it — the abc post was about 120 words.
+- Hedge a big unverified claim at the end, not the start — the abc post closed "If even part of this holds up, which field do you think AI rewrites next after number theory?"
+
 - Keep the draft short but not too short, easily understandable, and tied to the user's angle on infra, automation and software factories.
 
 - Verify every number against the source page or screenshot before you quote it, and flag numbers that come only from the company itself as company reported and not independently reproduced.
