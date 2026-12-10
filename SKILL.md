@@ -5,6 +5,7 @@
 - Write original words in the user's software factory voice, never copy another creator's post word for word.
 
 - Take only the topic and the structure from Guillermo Flor and Ruben Dominguez Ibar, plus YC launches the user points to.
+- Topics must fit the user's niche — software factories, infra, automation, AI agents doing real work — not just be fresh US companies. He deleted the Ramp $60B post Dec 9 after it went live because it felt off-niche for his branding.
 
 - Use the Flor structure for every draft, with a big news hook first, a short plain English takeaway, a numbered breakdown of three to four points, and a question at the end.
 
@@ -16,7 +17,7 @@
 
 - Treat any screenshot or image the user sends as reference only, never as the post image, unless the user explicitly says post the screenshot.
 
-- Show the exact draft text to the user and get approval before you post or schedule it.
+- Show the exact draft text to the user and get approval before you post or schedule it. Approval is per post, never a batch — a "post them all" yes still means show each post for review before it goes out. Never auto-post from a scheduled run without that per-post review.
 - Do not ask whether to draft a post — when a fresh topic is reported, draft it (with cover) and show it to the user.
 
 ## Build the cover in code
