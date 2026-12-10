@@ -72,8 +72,10 @@
 - Never copy a post word-for-word; report topic, hook and key facts only, and never post automatically from a check. Drafts need the user's approval first.
 - Stay silent when a check finds nothing new. Report a sign-in/code failure once, and do not retry it in the same run.
 
-## Vary the formats
+## Vary the formats (PAUSED)
 
+- PAUSED by the user on 2026-12-09 evening — hold off on varying formats for now. Default to the code-built cover format until he says otherwise. The end-of-week format comparison is on hold too.
+- The plan below resumes only when he says so.
 - Rotate formats across posts so the end-of-week comparison has real data: code-built cover, real screenshot, text-only, repost with an original take, and video only when clip material exists.
 - A repost is a repost plus a short original take in the user's voice, never a bare reshare and never a copy of the original post.
 - Compare every format at the end of the week on views and content interactions, and report the winner and loser per format.
