@@ -5,7 +5,7 @@
 - Write original words in the user's software factory voice, never copy another creator's post word for word.
 
 - Take only the topic and the structure from Guillermo Flor and Ruben Dominguez Ibar, plus YC launches the user points to.
-- Topics must fit the user's niche — software factories, infra, automation, AI agents doing real work — not just be fresh US companies. He deleted the Ramp $60B post Dec 9 after it went live because it felt off-niche for his branding.
+- Topics must fit the user's niche — software factories, infra, automation, AI agents doing real work — not just be fresh US companies. He deleted the Ramp $60B post Dec 9 after it went live because it felt off-niche for his branding. Life sciences is off-niche too — skip Valkai/life sciences posts (Dec 9).
 
 - Use the Flor structure for every draft, with a big news hook first, a short plain English takeaway, a numbered breakdown of three to four points, and a question at the end.
 
@@ -35,7 +35,7 @@
 
 - Build the cover with `~/workspace/goals/linkedin-branding-and-content/files/build_cover.py`, never with the image generator and never as a webpage screenshot.
 
-- Use a full bleed real photo as the background, tinted with the brand colour at 0.32 and brightened to 0.85, with a black fade from 58 percent down for the headline.
+- Use a full bleed real photo as the background, tinted with the brand colour at 0.32 and brightened to 0.85, with a black fade from 58 percent down for the headline. Keep the 0.32 tint: a lighter-tint experiment (0.16, Dec 10) made busy backgrounds too loud — the user preferred the v1 Quantum cover over v2/v3 and said the background looked weird with too much going on.
 
 - Never use a flat solid colour background and never add abstract decoration such as dots, diamonds or plus marks.
 
@@ -43,11 +43,11 @@
 
 - Render an official SVG logo with cairosvg in `~/workspace/.venv-rembg/bin/python` and recolour dark fills to white before you use it.
 
-- Remove the founder portrait background with rembg u2netp, place the huge cutout off centre, and let it overlap the insets.
+- Remove the founder portrait background with rembg u2netp, place the huge cutout off centre, and let it overlap the insets. When checking whether a portrait is grayscale, count only opaque pixels — transparent background pixels read as black and false-trigger the duotone, which washed out Pichai's face in the Quantum v2 (Dec 10).
 
 - Add one rectangular inset and one large lime ring circle with radius 120 to 150, each holding a real photo or a real data chart, never a generated image.
 
-- Set the headline in Inter weight 900 at 124px with tracking minus 3 and line height 0.98, with the company name and the key figure in lime, and the subhead in Inter weight 600 at 40px.
+- Set the headline in Inter weight 900 at 124px with tracking minus 3 and line height 0.98, with the company name and the key figure in lime, and the subhead in Inter weight 600 at 54px. Wrap the headline with balanced wrapping and no single-word lines — the greedy wrap stranded "at MIT" alone in the Quantum v1.
 
 - Leave out any kicker line and any investor or sponsor footer, since those marks belong to other brands and not to the user.
 
