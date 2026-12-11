@@ -12,6 +12,12 @@
 
 - Pick topics with real news or a non obvious insight. Skip topics that are common knowledge for engineers.
 
+- Treat "boring" as a final veto and never re-pitch a skipped topic. Anthropic Explore, Claude in Microsoft 365 and Gemini glasses all died that way Dec 10-11: incremental product or default changes and consumer hardware are boring even when fresh.
+
+- An explicit user override beats the niche, US-only and freshness filters for that item only. Lockheed lunar power beaming went ahead Dec 11 on "Just do it. It's cool", Nscale (UK) because he sent it, the Dec 5 post-quantum statement on "Draft it anyway", and the AI-defense valuation compilation despite no fresh announcement. Flag the conflict once, then draft it, state the real dates plainly, and use no BREAKING or JUST IN marker for old news or a compilation.
+
+- Treat pasted third-party material as material to verify, not as the user's claim or a post order. Split what is real from what is invented plainly before drafting any verified version. On Dec 11 a pasted X thread added a "Model 8", recursive self-improvement and a state takeover to Anthropic's real Model 7 paper; none of that was in the paper. A prediction-market percentage is not news either.
+
 - Use positive framing about every company and never write negativity about a company. Drop any business model critique, tension or question about whether it is a good business, even when the source post raises it.
 
 - Write posts in American English. Use math not maths and use American spellings throughout.
@@ -43,6 +49,10 @@
 - Keep the draft short but not too short, easily understandable, and tied to the user's angle on infra, automation and software factories. Keep jargon out of the post text — no routing schemes, interconnect specs, TFLOPs or kernel-level numbers. Any caveat goes in plain English ("early systems, short tests, best-case number"). Keep the full technical detail in the draft's accuracy flags only, never in the post. User called the Vera Rubin draft "too technical" Dec 11 and had it simplified on exactly these grounds.
 
 - Verify every number against the source page or screenshot before you quote it, and flag numbers that come only from the company itself as company reported and not independently reproduced.
+
+- Verify titles, deal status and quote attribution the same way, and never upgrade them later. Hassabis is Google DeepMind co-founder and chair, not CEO; Nvidia's Hugging Face acquisition had not closed; the Collison speed quote has no primary source, so no essay or interview may be claimed for it. Check current facts before correcting the user — his news awareness was fresher than the assistant's priors twice on Dec 10-11.
+
+- Apply a one-line wording correction everywhere at once — post text, cover and accuracy flags — and use neutral, non-judgmental terms. Dec 10-11: "deterministic" not "predictable" for the lava lamps, no "fake breach" label, and "smooth" removed from both the Alpamayo post and its cover.
 
 - Record accuracy flags in the drafts file when a source does not support a figure in the draft.
 
@@ -76,6 +86,10 @@
 
 - Show the finished cover to the user and wait for approval before you post it.
 
+- Use big-number inset cards, not charts: matplotlib bars are unreadable at inset size. Measure inset text before building so nothing clips. Check the background photo for a wrong-brand wall logo and for people who would show behind the founder cutout (a background head showed behind the cutout on the Dec 10 Explore cover; later covers used empty rooms), and swap a dark portrait on a dark background for a light-background one before rembg turns it into a black rectangle. Never use a product render as a real photo.
+
+- When adding an entry to the build cover script, anchor the edit on a unique surrounding block, never a bare bracket; a bare-anchor edit Dec 11 inserted the Flora entry inside another function and broke the file.
+
 ## Post through the browser
 
 - Post only through the browser signed in as the user, since no LinkedIn scheduler is connected for this lane.
@@ -93,6 +107,8 @@
 - When the user says skip a post, stop at once, check that it never went live, and confirm that to the user. Valkai and AssemblyAI were both stopped mid flight on Dec 10 and verified never live.
 
 - Delete a post at once when the user asks, verify the link then shows post not found, and do not repost it with the same wrong image.
+
+- Execute and verify any scheduling step at the moment it is promised. Palantir missed its Dec 10 5pm PT slot because it was never actually queued in LinkedIn's scheduler after being promised. Never say a post is scheduled until the queueing is confirmed.
 
 - If a scheduled post is missed or fails to publish, retry it once immediately in a fresh browser session. Check Gmail for any LinkedIn verification code with the search in:anywhere from:security-noreply@linkedin.com. The code does arrive in vbkotecha@gmail.com even when a run claims it did not. Pass the protected code reference to the browser. If the retry also fails, flag the miss to the user plainly with the reason and never stay silent about a missed post. On Dec 9 Tesla failed at 12:30pm PT on a code step and a retry at 12:34pm PT succeeded at 12:39pm PT with no code asked.
 
@@ -116,7 +132,7 @@
 
 - Never copy a post word for word. Report topic, hook and key facts only, and never post automatically from a check. Drafts need the user's approval first.
 
-- Stay silent when a check finds nothing new. Report a sign in or code failure once, and do not retry it in the same run.
+- Stay silent when a check finds nothing new. If LinkedIn shows a sign-in or auth wall at the start or mid-run, re-sign in once with the saved login, checking Gmail for a verification code if one is requested, then continue with the remaining sources (user changed this rule Dec 11 after a blocked run). Only one re-sign-in per run; if it fails again or a needed code cannot be found, stop and report once.
 
 ## Vary the formats (PAUSED)
 
@@ -140,7 +156,7 @@
 
 - When the user corrects something, reflect on the mistake in the reply: name what went wrong and why, not just fix it silently. He asked for this explicitly Dec 11.
 
-- Push every correction and reflection into this skill and to GitHub the same day it happens. The user asked Dec 11 whether corrections are actively pushed to the skill on GitHub — they must be, without waiting to be asked.
+- Push corrections and reflections to this skill and to GitHub once a day at night, not continuously as each one happens. The user set this Dec 11 ("You should be doing it once a day at night"): the nightly sync reviews the day, updates the skill, pushes, and reports only when something was pushed or the push failed.
 
 - Change the cover template, the headline style or the timing only after a comparison shows a clear result, and keep the change in this skill so the next run starts from it.
 
@@ -150,7 +166,7 @@
 
 - Mirror this skill to the public repo vbkotecha/linkedin-posts-tradedvc on main, including SKILL.md, skill.yaml and the lessons file.
 
-- Push an update to GitHub every time this skill changes, using the GitHub connector snapshot push. Record the commit SHA in the adjacent sync file. Do not push local sync metadata.
+- Push skill updates to GitHub in the nightly sync, using the GitHub connector snapshot push. Record the commit SHA in the adjacent sync file. Do not push local sync metadata.
 
 - Leave the empty auto generated README.md from initialization alone.
 

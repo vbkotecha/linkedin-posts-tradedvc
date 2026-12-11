@@ -52,3 +52,16 @@
 - List spacing: Nscale post had no blank lines between numbered items; Collison post had a double blank line from a typed-chunk join. Rule: blank line between every list item, verify exactly one blank line and single spaces on the live post.
 - Too technical: Vera Rubin draft simplified to plain English. Rule: no jargon in post text, detail in accuracy flags only.
 - Reflect when corrected: name the mistake and why, don't just fix silently. Push corrections to the skill and GitHub same day.
+
+## Dec 11 2026, later corrections
+
+- Push cadence: corrections go to the skill and GitHub once a day at night, not continuously. The user corrected the same-day push rule the same day it was written.
+- Fresh-check sign-in: re-sign in once on an auth wall (saved login, Gmail code if asked) and continue; only report if that fails. Replaces the old do-not-retry rule.
+- "Boring" is a final veto: Anthropic Explore, Claude in Microsoft 365 and Gemini glasses were skipped as boring Dec 10-11 and must not be re-pitched.
+- User override beats the filters: Lockheed ("Just do it. It's cool"), UK-based Nscale (he sent it), the Dec 5 post-quantum statement ("Draft it anyway") and the AI-defense valuation compilation all went ahead; dates stated plainly, no urgency marker for old or compiled material.
+- Pasted rumor material is verified, not posted: the Dec 11 X thread's Model 8 / recursive self-improvement / state-takeover claims were invented additions to Anthropic's real Model 7 paper.
+- Wording corrections apply to post, cover and flags at once, in neutral terms ("deterministic" not "predictable", no "fake breach", "smooth" removed from post and cover).
+- Titles, deal status and quote attribution are verified and never upgraded (Hassabis is chair not CEO, Nvidia/Hugging Face had not closed, Collison quote has no primary source).
+- Palantir missed its Dec 10 5pm PT slot because it was never queued after being promised. Verify scheduling at the moment it is promised.
+- Cover craft: big-number inset cards not charts, measure inset text, check backgrounds for wrong-brand logos and people behind the cutout, light-background portraits for rembg, no renders as real photos, and anchor build-script edits on a unique block.
+- LinkedIn editor: chunked typing can add a blank line at the join (Collison items 2-3, fixed by forward-deleting one blank line from the end of item 2 and verifying on a fresh navigation); the composer intermittently drops spaces.
