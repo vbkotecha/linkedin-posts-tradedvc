@@ -2,25 +2,45 @@
 
 ## Draft the post
 
-- Write original words in the user's software factory voice, never copy another creator's post word for word.
+- Confirm the topic and subject before drafting. Think through what the post is actually about first. A screenshot or link the user sends is a pointer to a topic, not necessarily the subject: on Dec 11 he sent an analyst's ride post meaning talk about Nvidia self-driving, and the draft wrongly centered the analyst ("Not this walter guy bro"). When the subject could be the company or product versus the person or post in the screenshot, the company or product is the subject unless he says otherwise. State the topic back in one line when presenting the draft, so a wrong subject is caught before posting.
+
+- Write original words in the user's software factory voice and never copy another creator's post word for word.
 
 - Take only the topic and the structure from Guillermo Flor and Ruben Dominguez Ibar, plus YC launches the user points to.
-- Topics must fit the user's niche — software factories, infra, automation, AI agents doing real work — not just be fresh US companies. He deleted the Ramp $60B post Dec 9 after it went live because it felt off-niche for his branding. Life sciences is off-niche too — skip Valkai/life sciences posts (Dec 9).
+
+- Keep topics inside the user's niche of software factories, infra, automation and AI agents doing real work. Skip topics that are only fresh. He deleted the Ramp 60B post on Dec 9 after it went live because it felt off niche for his branding. Skip life sciences too.
+
+- Pick topics with real news or a non obvious insight. Skip topics that are common knowledge for engineers.
+
+- Use positive framing about every company and never write negativity about a company. Drop any business model critique, tension or question about whether it is a good business, even when the source post raises it.
+
+- Write posts in American English. Use math not maths and use American spellings throughout.
+
+- Add a real and currently open job listing at the company into the post only for startup raising posts, and do it sparingly. People save those posts, which pushes them further. Verify the role is actually open on the company's careers page or Greenhouse before you quote it. Never invent a role, title or link.
 
 - Use the Flor structure for every draft, with a big news hook first, a short plain English takeaway, a numbered breakdown of three to four points, and a question at the end.
 
 ## Hooks
 
-- Lead with the news, not the setup. The first line must work on its own — LinkedIn truncates after about two lines.
-- Model hook (Dec 8 abc conjecture post, 1,639 impressions, best recent post): "BREAKING: An Anthropic mathematician says he used Claude to crack the abc conjecture." Anatomy: urgency marker + named actor + surprising concrete claim + real stakes (a famous unsolved problem).
-- Use BREAKING only for genuinely shocking hard news. Rubén used it 2x in his last 15 own posts (both Nvidia surprises — Jensen's $1 salary, $20.25M interim-CEO pay). Rare, about 1 in 7 posts.
-- JUST IN is for a fresh drop or just-published resource — Rubén used it once ("JUST IN: 161 startups raising right now, in one sheet (with every pitch deck)"). 🚨 is occasional, for a big reveal or number.
-- Default is no marker at all. Most of Rubén's posts open plain — a quote, a stat, a list, a plain statement. The fact itself is the hook. Never put BREAKING or JUST IN on a post that isn't that kind of news.
-- Every hook is one sentence with a named actor, a concrete surprising claim, and the stakes. No throat-clearing, no generic setup.
-- Keep the whole post short when the hook carries it — the abc post was about 120 words.
-- Hedge a big unverified claim at the end, not the start — the abc post closed "If even part of this holds up, which field do you think AI rewrites next after number theory?"
+- Lead with the news, not the setup. The first line must work on its own because LinkedIn truncates after about two lines.
 
-- Keep the draft short but not too short, easily understandable, and tied to the user's angle on infra, automation and software factories.
+- Make the hook the strongest positive fact, first line. Never open with skepticism, caveats or negation — no "A skeptical analyst..." and no "It is not a driverless robotaxi" openings. The user rejected that draft Dec 11: "Very bad. Starts negatively and hook is bad". Accuracy limits still get stated, but after the value, framed as where it stands and what comes next, never as debunking.
+
+- Model the hook on the Dec 8 abc conjecture post, which had 1639 impressions and was the best recent post. Its text was BREAKING followed by a named actor, a surprising concrete claim and real stakes in a famous unsolved problem.
+
+- Use BREAKING only for genuinely shocking hard news. Ruben used it twice in his last 15 own posts, both times for Nvidia surprises. Rare means about 1 in 7 posts. User reiterated Dec 10: use BREAKING sparingly, only like the Cloudflare lava lamps post and the TRACE Act post — genuinely shocking hard news. When the user directs a marker per post, follow that direction; otherwise default to no marker.
+
+- Use JUST IN for a fresh drop or a just published resource. Ruben used it once for a sheet of 161 startups raising right now. Use the siren emoji only occasionally, for a big reveal or number.
+
+- Default to no marker at all. Most of Ruben's posts open plain with a quote, a stat, a list or a plain statement. The fact itself is the hook. Never put BREAKING or JUST IN on a post that is not that kind of news.
+
+- Make every hook one sentence with a named actor, a concrete surprising claim and the stakes. Use no throat clearing and no generic setup.
+
+- Keep the whole post short when the hook carries it. The abc post was about 120 words.
+
+- Hedge a big unverified claim at the end, not the start. The abc post closed by asking which field AI rewrites next after number theory if even part of this holds up.
+
+- Keep the draft short but not too short, easily understandable, and tied to the user's angle on infra, automation and software factories. Keep jargon out of the post text — no routing schemes, interconnect specs, TFLOPs or kernel-level numbers. Any caveat goes in plain English ("early systems, short tests, best-case number"). Keep the full technical detail in the draft's accuracy flags only, never in the post. User called the Vera Rubin draft "too technical" Dec 11 and had it simplified on exactly these grounds.
 
 - Verify every number against the source page or screenshot before you quote it, and flag numbers that come only from the company itself as company reported and not independently reproduced.
 
@@ -28,12 +48,13 @@
 
 - Treat any screenshot or image the user sends as reference only, never as the post image, unless the user explicitly says post the screenshot.
 
-- Show the exact draft text to the user and get approval before you post or schedule it. Approval is per post, never a batch — a "post them all" yes still means show each post for review before it goes out. Never auto-post from a scheduled run without that per-post review.
-- Do not ask whether to draft a post — when a fresh topic is reported, draft it (with cover) and show it to the user.
+- Show the exact draft text to the user and get approval before you post or schedule it. Approval is per post, never a batch. A post them all yes still means show each post for review before it goes out. Never auto post from a scheduled run without that per post review.
+
+- Do not ask whether to draft a post. When a fresh topic is reported, draft it with a cover and show it to the user.
 
 ## Build the cover in code
 
-- Build the cover with `~/workspace/goals/linkedin-branding-and-content/files/build_cover.py`, never with the image generator and never as a webpage screenshot.
+- Build the cover with the build cover script at the path in the goal workspace, never with the image generator and never as a webpage screenshot.
 
 - Use a full bleed real photo as the background, tinted with the brand colour at 0.32 and brightened to 0.85, with a black fade from 58 percent down for the headline.
 
@@ -41,13 +62,15 @@
 
 - Put a real company logo lockup at the top left in white, and move it to the top right when a rectangular inset sits at the top left.
 
-- Render an official SVG logo with cairosvg in `~/workspace/.venv-rembg/bin/python` and recolour dark fills to white before you use it.
+- Render an official SVG logo with cairosvg in the rembg Python environment and recolour dark fills to white before you use it.
 
 - Remove the founder portrait background with rembg u2netp, place the huge cutout off centre, and let it overlap the insets.
 
 - Add one rectangular inset and one large lime ring circle with radius 120 to 150, each holding a real photo or a real data chart, never a generated image.
 
 - Set the headline in Inter weight 900 at 124px with tracking minus 3 and line height 0.98, with the company name and the key figure in lime, and the subhead in Inter weight 600 at 40px.
+
+- Check every cover headline as a sensible plain sentence, not just for layout. Read it aloud before building. On Dec 11 "OpenAI and Anthropic move encryption to 2027" compressed a migration deadline into nonsense and the user rejected it; the fix was "OpenAI and Anthropic give encryption a 2027 deadline". A deadline, date or figure must attach to the thing it actually modifies.
 
 - Leave out any kicker line and any investor or sponsor footer, since those marks belong to other brands and not to the user.
 
@@ -57,7 +80,7 @@
 
 - Post only through the browser signed in as the user, since no LinkedIn scheduler is connected for this lane.
 
-- Type the approved text paragraph by paragraph, pressing Enter twice at each paragraph break, because pasting collapses the blank lines between paragraphs.
+- Type the approved text paragraph by paragraph, pressing Enter twice at each paragraph break, because pasting collapses the blank lines between paragraphs. Put a blank line between EVERY numbered or bulleted list item too — press Enter twice after each item, not just between paragraphs. Without it the list renders cramped with no space between items (user flagged this Dec 11 on the Nscale post: he could not see the space between the numbered items). Watch the joins between typed chunks: a chunk boundary can add an extra newline (double blank line between items, as on the Dec 11 Collison post) or drop spaces. Verify on the live post that every gap is exactly one blank line and spacing is single throughout, not just that blank lines exist.
 
 - Tag companies mentioned in the post as linked company mentions, and never tag a person.
 
@@ -65,30 +88,46 @@
 
 - Send the user only the live LinkedIn link after a post goes out, with no extra summary.
 
+- Before you list a post as awaiting review, or send its link again, check once whether it is already live. Exa was listed as awaiting review on Dec 10 after it was already live, and its link was sent again after it had gone live the night before. When a post is already live, confirm the original link and do not post it again.
+
+- When the user says skip a post, stop at once, check that it never went live, and confirm that to the user. Valkai and AssemblyAI were both stopped mid flight on Dec 10 and verified never live.
+
 - Delete a post at once when the user asks, verify the link then shows post not found, and do not repost it with the same wrong image.
-- If a scheduled post is missed or fails to publish, retry it once immediately in a fresh browser session — check Gmail for any LinkedIn verification code (search `in:anywhere from:security-noreply@linkedin.com`, the code does arrive in vbkotecha@gmail.com even when a run claims it didn't) and pass the protected code reference to the browser. If the retry also fails, flag the miss to the user plainly with the reason — never stay silent about a missed post. Dec 9 example: Tesla failed at 12:30pm PT on a code step, retry at 12:34pm PT succeeded at 12:39pm PT with no code asked.
+
+- If a scheduled post is missed or fails to publish, retry it once immediately in a fresh browser session. Check Gmail for any LinkedIn verification code with the search in:anywhere from:security-noreply@linkedin.com. The code does arrive in vbkotecha@gmail.com even when a run claims it did not. Pass the protected code reference to the browser. If the retry also fails, flag the miss to the user plainly with the reason and never stay silent about a missed post. On Dec 9 Tesla failed at 12:30pm PT on a code step and a retry at 12:34pm PT succeeded at 12:39pm PT with no code asked.
 
 ## Keep the cadence and the timing
 
-- Freshness wins over spacing. Post numerous times per day when the content is fresh, even if that breaks the old 3x/week / 24h-apart rule.
-- Never post a batch all at once. Space approved posts throughout the day, one at a time, and verify each live post before starting the next one. One browser posting task at a time.
+- Freshness wins over spacing. Post numerous times per day when the content is fresh, even if that breaks the old 3x per week and 24h apart rule.
+
+- Never post a batch all at once. Space approved posts throughout the day, one at a time, and verify each live post before starting the next one. Run one browser posting task at a time.
+
 - Give every scheduling time in Pacific time, never in IST.
+
 - Post fresh news the same day when the user asks for it, even if that breaks the normal spacing, and say plainly that it does.
 
 ## Monitor for fresh topics
 
-- Check LinkedIn every 2 hours via the cron `linkedin-fresh-check` (goal-owned, LinkedIn branding and content): Guillermo Flor, Rubén Domínguez Ibar, and Y Combinator, read-only, signed in as the user.
-- US companies only. Exclude Nubank (Brazilian) and any non-US company. Skip the Amazon $100 AI notetaking device entirely.
-- Exclude anything already posted or drafted — check `linkedin-drafts-dec09-batch.md`, `linkedin-drafts-dec09-us6.md`, and the seen-list at `workspace/goals/linkedin-branding-and-content/hidden_files/linkedin-seen-posts.md` first, and append every new URL reported there.
-- Never copy a post word-for-word; report topic, hook and key facts only, and never post automatically from a check. Drafts need the user's approval first.
-- Stay silent when a check finds nothing new. Report a sign-in/code failure once, and do not retry it in the same run.
+- Check LinkedIn every 2 hours through the linkedin fresh check cron, which is goal owned for LinkedIn branding and content. Watch Guillermo Flor, Ruben Dominguez Ibar and Y Combinator, read only, signed in as the user.
+
+- Watch US companies only. Exclude Nubank and any non US company. Skip the Amazon 100 dollar AI notetaking device entirely.
+
+- Exclude anything already posted or drafted. Check the Dec 9 draft files and the seen list in the goal workspace first, and append every new URL reported there.
+
+- Never copy a post word for word. Report topic, hook and key facts only, and never post automatically from a check. Drafts need the user's approval first.
+
+- Stay silent when a check finds nothing new. Report a sign in or code failure once, and do not retry it in the same run.
 
 ## Vary the formats (PAUSED)
 
-- PAUSED by the user on 2026-12-09 evening — hold off on varying formats for now. Default to the code-built cover format until he says otherwise. The end-of-week format comparison is on hold too.
+- Format variation is paused by the user on 2026-12-09 evening. Hold off on varying formats for now. Default to the code built cover format until he says otherwise. The end of week format comparison is on hold too.
+
 - The plan below resumes only when he says so.
-- Rotate formats across posts so the end-of-week comparison has real data: code-built cover, real screenshot, text-only, repost with an original take, and video only when clip material exists.
-- A repost is a repost plus a short original take in the user's voice, never a bare reshare and never a copy of the original post.
+
+- Rotate formats across posts so the end of week comparison has real data. Use code built cover, real screenshot, text only, repost with an original take, and video only when clip material exists.
+
+- Make a repost a repost plus a short original take in the user's voice, never a bare reshare and never a copy of the original post.
+
 - Compare every format at the end of the week on views and content interactions, and report the winner and loser per format.
 
 ## Learn from each post
@@ -97,7 +136,11 @@
 
 - Compare formats at the end of the week, such as with image, text only and with cover, and report the winner and the loser on views and content interactions.
 
-- Add every new mistake to `references/lessons-dec09.md` in this skill, with the date, what went wrong and the rule that now prevents it.
+- Add every new mistake to the lessons file in this skill, with the date, what went wrong and the rule that now prevents it.
+
+- When the user corrects something, reflect on the mistake in the reply: name what went wrong and why, not just fix it silently. He asked for this explicitly Dec 11.
+
+- Push every correction and reflection into this skill and to GitHub the same day it happens. The user asked Dec 11 whether corrections are actively pushed to the skill on GitHub — they must be, without waiting to be asked.
 
 - Change the cover template, the headline style or the timing only after a comparison shows a clear result, and keep the change in this skill so the next run starts from it.
 
@@ -105,9 +148,17 @@
 
 ## Keep it on GitHub
 
-- Mirror this skill to the public repo `vbkotecha/linkedin-posts-tradedvc` on `main`: `SKILL.md`, `skill.yaml`, `references/lessons-dec09.md`.
-- Push an update to GitHub every time this skill changes, using the GitHub connector snapshot push (record the commit SHA in the adjacent `.muse-github-snapshot-sync.json` file). Do not push local sync metadata.
-- The repo also contains an empty auto-generated `README.md` from initialization — leave it alone.
+- Mirror this skill to the public repo vbkotecha/linkedin-posts-tradedvc on main, including SKILL.md, skill.yaml and the lessons file.
+
+- Push an update to GitHub every time this skill changes, using the GitHub connector snapshot push. Record the commit SHA in the adjacent sync file. Do not push local sync metadata.
+
+- Leave the empty auto generated README.md from initialization alone.
+
+## Available connectors
+
+- [GitHub](/opt/hatch/connectors/github/CONNECTOR.md) for pushing skill updates to the public mirror repo.
+
+- [Gmail](/opt/hatch/connectors/gmail/CONNECTOR.md) for searching for a LinkedIn verification code when a missed post retry needs one.
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 

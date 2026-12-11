@@ -43,3 +43,12 @@
 
 - The user asked twice to literally copy Guillermo Flor and later Ruben Dominguez Ibar, including copy, proofread and post.
 - Muse declined and used topic and structure only, with original words. That refusal is part of the skill.
+
+## Dec 11 2026 corrections
+
+- Wrong subject: user sent an analyst's Alpamayo ride post meaning "talk about Nvidia self-driving"; draft centered the analyst. He corrected: "Not this walter guy bro", then "Always think and confirm the topic before posting." Rule: confirm topic/subject before drafting; screenshot is a pointer, company/product is the subject; state topic in one line when presenting.
+- Headline nonsense: "OpenAI and Anthropic move encryption to 2027" compressed a deadline into nonsense. Rule: read every cover headline as a plain sentence before building.
+- Negative hook: Alpamayo draft opened "A skeptical analyst..." / "It is not a driverless robotaxi". User: "Very bad. Starts negatively and hook is bad". Rule: hook is the strongest positive fact; limits after the value.
+- List spacing: Nscale post had no blank lines between numbered items; Collison post had a double blank line from a typed-chunk join. Rule: blank line between every list item, verify exactly one blank line and single spaces on the live post.
+- Too technical: Vera Rubin draft simplified to plain English. Rule: no jargon in post text, detail in accuracy flags only.
+- Reflect when corrected: name the mistake and why, don't just fix silently. Push corrections to the skill and GitHub same day.
