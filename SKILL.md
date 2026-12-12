@@ -14,6 +14,8 @@
 
 - Treat "boring" as a final veto and never re-pitch a skipped topic. Anthropic Explore, Claude in Microsoft 365 and Gemini glasses all died that way Dec 10-11: incremental product or default changes and consumer hardware are boring even when fresh.
 
+- Treat "tacky" as a final veto too, and do not resurrect the topic with a rewrite. The Tom Brown Anthropic share-gift draft was skipped Dec 12 as tacky even after a tighter rewrite: philanthropy and wealth-distribution framing is off-lane even when fresh and big.
+
 - An explicit user override beats the niche, US-only and freshness filters for that item only. Lockheed lunar power beaming went ahead Dec 11 on "Just do it. It's cool", Nscale (UK) because he sent it, the Dec 5 post-quantum statement on "Draft it anyway", and the AI-defense valuation compilation despite no fresh announcement. Flag the conflict once, then draft it, state the real dates plainly, and use no BREAKING or JUST IN marker for old news or a compilation.
 
 - Treat pasted third-party material as material to verify, not as the user's claim or a post order. Split what is real from what is invented plainly before drafting any verified version. On Dec 11 a pasted X thread added a "Model 8", recursive self-improvement and a state takeover to Anthropic's real Model 7 paper; none of that was in the paper. A prediction-market percentage is not news either.
@@ -22,7 +24,9 @@
 
 - Write posts in American English. Use math not maths and use American spellings throughout.
 
-- Add a real and currently open job listing at the company into the post only for startup raising posts, and do it sparingly. People save those posts, which pushes them further. Verify the role is actually open on the company's careers page or Greenhouse before you quote it. Never invent a role, title or link.
+- Add a real and currently open job listing at the company into the post only for startup raising posts, and do it sparingly. People save those posts, which pushes them further. Verify the role is actually open on the company's own careers page or its ATS (Greenhouse, Ashby) before you quote it; an undated third-party listing is not verification, so omit the job line instead (Zo Computer, Dec 12). Never invent a role, title or link.
+
+- Verify the original announcement date, not the republication date. Concept came out of stealth Dec 8, not Dec 11 when coverage republished it; the draft stated Dec 8 plainly with no urgency marker. Check the press-release dateline or the company's own post before calling news fresh.
 
 - Use the Flor structure for every draft, with a big news hook first, a short plain English takeaway, a numbered breakdown of three to four points, and a question at the end.
 
@@ -58,7 +62,7 @@
 
 - Treat any screenshot or image the user sends as reference only, never as the post image, unless the user explicitly says post the screenshot.
 
-- Show the exact draft text to the user and get approval before you post or schedule it. Approval is per post, never a batch. A post them all yes still means show each post for review before it goes out. Never auto post from a scheduled run without that per post review.
+- Show the exact draft text to the user and get approval before you post or schedule it. Approval is per post, never a batch. A "post them all" / "Post all" yes still means post the already-reviewed item now and show the rest as drafts for review before they go out (Dec 12). Never auto post from a scheduled run without that per post review.
 
 - Do not ask whether to draft a post. When a fresh topic is reported, draft it with a cover and show it to the user.
 
@@ -96,7 +100,9 @@
 
 - Type the approved text paragraph by paragraph, pressing Enter twice at each paragraph break, because pasting collapses the blank lines between paragraphs. Put a blank line between EVERY numbered or bulleted list item too — press Enter twice after each item, not just between paragraphs. Without it the list renders cramped with no space between items (user flagged this Dec 11 on the Nscale post: he could not see the space between the numbered items). Watch the joins between typed chunks: a chunk boundary can add an extra newline (double blank line between items, as on the Dec 11 Collison post) or drop spaces. Verify on the live post that every gap is exactly one blank line and spacing is single throughout, not just that blank lines exist.
 
-- Tag companies mentioned in the post as linked company mentions, and never tag a person.
+- Tag companies mentioned in the post as linked company mentions, ALL of them INLINE at first mention — never an end-of-post tag line (user Dec 12, final: "ensure in line tags are occurring. Not after"; supersedes the earlier lesser-known-inline/big-names-at-end split). Never tag a person. If the inline mention picker is finicky, retry; only fall back to end-of-post if truly impossible, and flag it to the user. Leave already-live posts as they are when this rule changes; do not edit them to move tags.
+
+- Verify a tag resolves to the right company before publishing, especially for common names: Zo Computer had to resolve to the Brooklyn zo.computer company (pegasus logo), not another "Zo". If no company page can be verified, leave the company untagged rather than tagging a lookalike (Concept and Mecka, Dec 12). Only tag companies actually named in the post text — xAI was dropped from the Dec 12 Musk post because it was never mentioned. Check for duplicate tags before publishing; the Runlayer tag appeared twice Dec 12 and had to be edited out after posting.
 
 - Publish to Anyone for global visibility, then open the live post page and verify the text, the blank lines, the company tag and the cover image.
 
@@ -155,6 +161,10 @@
 - Add every new mistake to the lessons file in this skill, with the date, what went wrong and the rule that now prevents it.
 
 - When the user corrects something, reflect on the mistake in the reply: name what went wrong and why, not just fix it silently. He asked for this explicitly Dec 11.
+
+- Never announce a fix or rule as applied until the edit is actually made and verified in the file. On Dec 12 the inline-tag rule was announced before the skill edit landed and had to be walked back.
+
+- If LinkedIn drops the session or errors mid-post, sign back in with the saved login, confirm the post is not already live, then recreate it once. Dec 12: the session expired during the Concept and NSPM-19 posts (NSPM-19 failed on image upload); both were confirmed not live before recreating, so only one copy of each went out.
 
 - Push corrections and reflections to this skill and to GitHub once a day at night, not continuously as each one happens. The user set this Dec 11 ("You should be doing it once a day at night"): the nightly sync reviews the day, updates the skill, pushes, and reports only when something was pushed or the push failed.
 

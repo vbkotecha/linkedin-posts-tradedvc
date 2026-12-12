@@ -65,3 +65,22 @@
 - Palantir missed its Dec 10 5pm PT slot because it was never queued after being promised. Verify scheduling at the moment it is promised.
 - Cover craft: big-number inset cards not charts, measure inset text, check backgrounds for wrong-brand logos and people behind the cutout, light-background portraits for rembg, no renders as real photos, and anchor build-script edits on a unique block.
 - LinkedIn editor: chunked typing can add a blank line at the join (Collison items 2-3, fixed by forward-deleting one blank line from the end of item 2 and verifying on a fresh navigation); the composer intermittently drops spaces.
+
+## Dec 12 2026 — tagging placement
+- User reviewed tag placement: tags at the END of the post are fine/better. Keep it consistent; inline is acceptable variation. If the mention picker is finicky inline, tag at the end rather than fighting it. Do not edit already-live posts to move tags.
+- Refinement (user Dec 12): if it's a LESS-KNOWN company, tag it INLINE at first mention (readers need the link in context). Well-known companies can stay end-of-post.
+- Topic veto (user Dec 12): Tom Brown share-gift draft skipped as "tacky" — philanthropy/wealth-distribution framing is off-lane even when fresh and big. Don't draft sentimental ownership-gift stories.
+
+## Dec 12 tagging placement — FINAL: inline always
+- User Dec 12 14:41 IST: "Please ensure in line tags are occurring. Not after" — supersedes lesser-known-inline/big-names-at-end. ALL company tags INLINE at first mention, never end-of-post tag line. If inline picker finicky, retry; only fall back to end if truly impossible and flag it.
+
+## Dec 12 2026, evening sync — rest of the day
+
+- "Tacky" is a final veto like "boring": Tom Brown share-gift skipped Dec 12 even after a rewrite; do not resurrect.
+- Tag identity: verify the picker resolves to the right company (Zo Computer = Brooklyn zo.computer, pegasus logo); unverified company = untagged, never a lookalike (Concept, Mecka). Only tag companies named in the text (xAI dropped from Musk post). Check for duplicate tags pre-publish (Runlayer tag doubled, edited out after).
+- Leave already-live posts as-is when the tag rule changes (OpenAI IPO post kept end tags; it predated the final inline rule).
+- Session expiry mid-post (Concept, NSPM-19 image-upload failure): sign back in, confirm not live, recreate once — one copy only.
+- Never announce a fix/rule applied before the edit is verified in the file (inline-tag announcement ran ahead of the edit Dec 12, walked back).
+- Job line needs a currently-open role on the company's own careers page/ATS; undated third-party listing = omit (Zo).
+- Verify original announcement date, not republication (Concept Dec 8 stealth exit, not Dec 11 coverage; date stated plainly, no marker).
+- "Post all" = post the already-reviewed item now, show the rest as drafts for per-post review.
