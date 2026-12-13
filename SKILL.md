@@ -16,7 +16,9 @@
 
 - Treat "tacky" as a final veto too, and do not resurrect the topic with a rewrite. The Tom Brown Anthropic share-gift draft was skipped Dec 12 as tacky even after a tighter rewrite: philanthropy and wealth-distribution framing is off-lane even when fresh and big.
 
-- An explicit user override beats the niche, US-only and freshness filters for that item only. Lockheed lunar power beaming went ahead Dec 11 on "Just do it. It's cool", Nscale (UK) because he sent it, the Dec 5 post-quantum statement on "Draft it anyway", and the AI-defense valuation compilation despite no fresh announcement. Flag the conflict once, then draft it, state the real dates plainly, and use no BREAKING or JUST IN marker for old news or a compilation.
+- An explicit user override beats the niche, US-only and freshness filters for that item only. Lockheed lunar power beaming went ahead Dec 11 on "Just do it. It's cool", Nscale (UK) because he sent it, the Dec 5 post-quantum statement on "Draft it anyway", and the AI-defense valuation compilation despite no fresh announcement. Flag the conflict once, then draft it, state the real dates plainly, and use no BREAKING or JUST IN marker for old news or a compilation. Dec 13 "Go for all" overrode skip recommendations on five stale, repetitive or unconfirmed topics at once (Nvidia venture surge, Tesla Robotaxi Miami, unconfirmed Tesla Optimus sprint, LeoLabs, Google mafia) — each was still drafted and shown individually for review before his "Go" posted them in order. A batch override is not batch approval.
+
+- The user may approve a stale or off-niche post explicitly as a data experiment, not as a filter change. Dec 13 he approved the AI-biology compilation (life sciences, normally off-niche) and the Dec 8 OpenRouter agent-token report with "Do it for just for the data, do stale posts still work?" Draft it with plain dates and no marker, record it as a stale/compilation test, and do not call a verdict from posts only hours old — compare its numbers later against fresh posts before changing any rule.
 
 - Treat pasted third-party material as material to verify, not as the user's claim or a post order. Split what is real from what is invented plainly before drafting any verified version. On Dec 11 a pasted X thread added a "Model 8", recursive self-improvement and a state takeover to Anthropic's real Model 7 paper; none of that was in the paper. A prediction-market percentage is not news either.
 
@@ -53,6 +55,10 @@
 - Keep the draft short but not too short, easily understandable, and tied to the user's angle on infra, automation and software factories. Keep jargon out of the post text — no routing schemes, interconnect specs, TFLOPs or kernel-level numbers. Any caveat goes in plain English ("early systems, short tests, best-case number"). Keep the full technical detail in the draft's accuracy flags only, never in the post. User called the Vera Rubin draft "too technical" Dec 11 and had it simplified on exactly these grounds.
 
 - Verify every number against the source page or screenshot before you quote it, and flag numbers that come only from the company itself as company reported and not independently reproduced.
+
+- Re-verify compilations company by company and recompute the total from verified figures only; never carry over the source list's headline total. Dec 13: Rubén's Google-mafia $1.28T became nine verified companies at $1.25T after dropping stale marks and Instagram (no standalone valuation), with intern-only Google links stated honestly in the post; the Facebook-mafia list was likewise trimmed to five verified companies at $279B. Distinguish aggregates from the subject's own share — Nvidia's $217B was the full size of rounds it joined, not its own checks — and keep unlike quantities apart: registered fleet is not cars actively carrying riders, and design capacity (Optimus line built for 1M/year) is not current output.
+
+- Attribute an unconfirmed claim in the hook and on the cover, not just in the flags, and separate it from what is confirmed. Dec 13 Tesla Optimus sprint: hook and cover subhead said reported/not confirmed by Tesla (Crypto Briefing citing a Kalshi post), the breakdown then gave Tesla's confirmed Fremont production and timeline, and no BREAKING or JUST IN marker was used. An unconfirmed single-source claim the user overrides in still posts hedged.
 
 - Verify titles, deal status and quote attribution the same way, and never upgrade them later. Hassabis is Google DeepMind co-founder and chair, not CEO; Nvidia's Hugging Face acquisition had not closed; the Collison speed quote has no primary source, so no essay or interview may be claimed for it. Check current facts before correcting the user — his news awareness was fresher than the assistant's priors twice on Dec 10-11.
 
@@ -138,7 +144,7 @@
 
 - Never copy a post word for word. Report topic, hook and key facts only, and never post automatically from a check. Drafts need the user's approval first.
 
-- Stay silent when a check finds nothing new. If LinkedIn shows a sign-in or auth wall at the start or mid-run, re-sign in once with the saved login, checking Gmail for a verification code if one is requested, then continue with the remaining sources (user changed this rule Dec 11 after a blocked run). Only one re-sign-in per run; if it fails again or a needed code cannot be found, stop and report once.
+- Stay silent when a check finds nothing new. If LinkedIn shows a sign-in or auth wall at the start or mid-run, re-sign in once with the saved login, checking Gmail for a verification code if one is requested, then continue with the remaining sources (user changed this rule Dec 11 after a blocked run). Only one re-sign-in per run; if it fails again or a needed code cannot be found, stop and report once, naming which sources went unchecked (Dec 13 12:50 IST: Flor read, a second auth wall stopped Rubén and YC; the next check recovered).
 
 ## Vary the formats (PAUSED)
 
@@ -164,7 +170,7 @@
 
 - Never announce a fix or rule as applied until the edit is actually made and verified in the file. On Dec 12 the inline-tag rule was announced before the skill edit landed and had to be walked back.
 
-- If LinkedIn drops the session or errors mid-post, sign back in with the saved login, confirm the post is not already live, then recreate it once. Dec 12: the session expired during the Concept and NSPM-19 posts (NSPM-19 failed on image upload); both were confirmed not live before recreating, so only one copy of each went out.
+- If LinkedIn drops the session or errors mid-post, sign back in with the saved login, confirm the post is not already live, then recreate it once. Dec 12: the session expired during the Concept and NSPM-19 posts (NSPM-19 failed on image upload); both were confirmed not live before recreating, so only one copy of each went out. Dec 13 the same recovery held for the Nvidia venture and LeoLabs posts (signed out mid-draft, no verification code requested). If the composer itself is corrupted — mention dropdown failing, session hanging, as on the Dec 12 Gemini post — discard the draft and restart fresh rather than fighting it: upload the image first, then type the text with a space before each @ so the inline mention picker triggers cleanly.
 
 - Push corrections and reflections to this skill and to GitHub once a day at night, not continuously as each one happens. The user set this Dec 11 ("You should be doing it once a day at night"): the nightly sync reviews the day, updates the skill, pushes, and reports only when something was pushed or the push failed.
 

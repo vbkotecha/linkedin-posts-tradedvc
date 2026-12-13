@@ -84,3 +84,12 @@
 - Job line needs a currently-open role on the company's own careers page/ATS; undated third-party listing = omit (Zo).
 - Verify original announcement date, not republication (Concept Dec 8 stealth exit, not Dec 11 coverage; date stated plainly, no marker).
 - "Post all" = post the already-reviewed item now, show the rest as drafts for per-post review.
+
+## Dec 13 2026 — overrides, compilations, composer recovery
+
+- "Go for all" override: user overrode skip recommendations on five stale/repetitive/unconfirmed topics (Nvidia venture surge, Tesla Robotaxi Miami, unconfirmed Tesla Optimus sprint, LeoLabs, Google mafia). Each was drafted and shown individually; his later "Go" posted them in order, all verified live. Batch override ≠ batch approval.
+- "Just for the data": user approved the off-niche AI-biology compilation and the stale Dec 8 OpenRouter report explicitly as a test of whether stale posts still work. Record as experiment; no verdict from hours-old posts, and no filter change until numbers are compared.
+- Compilation totals are recomputed from verified figures: Google mafia $1.28T → nine companies/$1.25T (stale marks and Instagram dropped, intern-only links stated); Facebook mafia trimmed to five/$279B. Aggregates ≠ own share ($217B rounds Nvidia joined ≠ its checks); registered ≠ actively carrying riders; design capacity ≠ output.
+- Unconfirmed claims post hedged in hook and cover (Optimus sprint: reported, not confirmed by Tesla), confirmed facts separated in the breakdown, no urgency marker.
+- Composer recovery: mention dropdown failing / session hanging (Gemini) → discard draft, restart fresh, upload image first, space before @. Session signed out mid-draft again Dec 13 (Nvidia venture, LeoLabs): re-sign in, confirm not live, recreate once.
+- Fresh check partial: Dec 13 12:50 IST second auth wall after the one allowed re-sign-in stopped the run with Rubén/YC unchecked; reported as partial, next check recovered.
