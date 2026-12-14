@@ -93,3 +93,13 @@
 - Unconfirmed claims post hedged in hook and cover (Optimus sprint: reported, not confirmed by Tesla), confirmed facts separated in the breakdown, no urgency marker.
 - Composer recovery: mention dropdown failing / session hanging (Gemini) → discard draft, restart fresh, upload image first, space before @. Session signed out mid-draft again Dec 13 (Nvidia venture, LeoLabs): re-sign in, confirm not live, recreate once.
 - Fresh check partial: Dec 13 12:50 IST second auth wall after the one allowed re-sign-in stopped the run with Rubén/YC unchecked; reported as partial, next check recovered.
+
+## Dec 14 2026 — exact-image permission, composer spaces, status wording
+
+- Exact image is a one-post permission: Donut/Dots consumer hardware was flagged as normally "boring", user said "The exact same image is also fine" and later "go"; the leaked concept sheet was cropped from his screenshot (no code-built cover, called a leaked render not a photo, claims hedged as unconfirmed by OpenAI) and went live. Screenshot-as-reference remains the default.
+- Overlap override: Astra-vs-Fable token efficiency overlapped the Dec 12 Astra cost post and used Dec 11-12 data; flagged once, user said "go", live. Flag boring/stale/overlapping once, then his word ends it for that item.
+- Topic narrowing: "Just the last part" on the God-mode screenshot meant draft only the AGENTS.md 128-subagents instruction, excluding the Codex settings/persistent-mode part.
+- Composer space-stripping: typing with an image attached stripped every space, reproducibly. Workaround: remove image, type paragraph by paragraph with inline mentions, re-attach the same image, verify live. This overrides upload-image-first only for this symptom.
+- Negative data, positive frame: patch-gap draft (<3h vs 43 days, 344x; Microsoft Oct / Verizon 2026 DBIR, dates plain, no marker) framed around automation, no company negativity; Meta outage skipped as negative with no such angle, Terafab skipped as stale.
+- Unsigned proposal wording: Project Primrose county vote on a draft agreement was written as "voted today" with $8B as a draft floor and OpenAI unsigned — never "approved" or money spent.
+- Stale-post verdict still pending: early Dec 14 reactions were thin on both stale and fresh posts; comparison set for Dec 16, median vs median. No verdict from hours-old posts.
