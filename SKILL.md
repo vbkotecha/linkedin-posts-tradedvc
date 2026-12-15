@@ -16,6 +16,8 @@
 
 - Treat "tacky" as a final veto too, and do not resurrect the topic with a rewrite. The Tom Brown Anthropic share-gift draft was skipped Dec 12 as tacky even after a tighter rewrite: philanthropy and wealth-distribution framing is off-lane even when fresh and big.
 
+- Analyst initiations and price targets are not news, and an incremental UI merge is boring even from a frontier lab. Dec 15: the Goldman Sachs Anthropic Buy initiation ($164 target) was skipped as analyst noise, and OpenAI merging ChatGPT Chat + Work into one experience was skipped as incremental UI announced alongside the already-posted Skydive. Do not re-pitch either without a new angle.
+
 - An explicit user override beats the niche, US-only and freshness filters for that item only. Lockheed lunar power beaming went ahead Dec 11 on "Just do it. It's cool", Nscale (UK) because he sent it, the Dec 5 post-quantum statement on "Draft it anyway", and the AI-defense valuation compilation despite no fresh announcement. Flag the conflict once, then draft it, state the real dates plainly, and use no BREAKING or JUST IN marker for old news or a compilation. Dec 13 "Go for all" overrode skip recommendations on five stale, repetitive or unconfirmed topics at once (Nvidia venture surge, Tesla Robotaxi Miami, unconfirmed Tesla Optimus sprint, LeoLabs, Google mafia) — each was still drafted and shown individually for review before his "Go" posted them in order. A batch override is not batch approval. Dec 14 the same applied singly: the OpenAI Donut/Dots device (consumer hardware, normally the "boring" veto) and the Astra-vs-Fable token-efficiency post (overlapping the Dec 12 Astra cost post, Dec 11-12 data) both went live on his "go" after the boring/overlap flags were stated once. Flag boring, stale or overlapping once, then his word ends it for that item.
 
 - The user may approve a stale or off-niche post explicitly as a data experiment, not as a filter change. Dec 13 he approved the AI-biology compilation (life sciences, normally off-niche) and the Dec 8 OpenRouter agent-token report with "Do it for just for the data, do stale posts still work?" Draft it with plain dates and no marker, record it as a stale/compilation test, and do not call a verdict from posts only hours old — compare its numbers later against fresh posts before changing any rule.
@@ -54,11 +56,15 @@
 
 - Keep the draft short but not too short, easily understandable, and tied to the user's angle on infra, automation and software factories. Keep jargon out of the post text — no routing schemes, interconnect specs, TFLOPs or kernel-level numbers. Any caveat goes in plain English ("early systems, short tests, best-case number"). Keep the full technical detail in the draft's accuracy flags only, never in the post. User called the Vera Rubin draft "too technical" Dec 11 and had it simplified on exactly these grounds.
 
-- Verify every number against the source page or screenshot before you quote it, and flag numbers that come only from the company itself as company reported and not independently reproduced.
+- Verify every number against the source page or screenshot before you quote it, and flag numbers that come only from the company itself as company reported and not independently reproduced. Fresh-check and browser-read figures can be wrong: Dec 15 the first Oracle figures read in the browser were wrong against Oracle's own release (cloud infrastructure +146% to $10.0B, revenue +38% to $22.09B), so verify earnings and deal figures against the primary release before drafting, not the creator post or the browser summary.
+
+- Never speculate about an unnamed party to a deal. Dec 15 Cloudflare's $8.6B seven-year agreement was with an unnamed leading US AI company; the post kept the customer unnamed and guessed at no identity in the hook, breakdown or cover. An unnamed counterparty stays unnamed until a primary source names it.
 
 - Re-verify compilations company by company and recompute the total from verified figures only; never carry over the source list's headline total. Dec 13: Rubén's Google-mafia $1.28T became nine verified companies at $1.25T after dropping stale marks and Instagram (no standalone valuation), with intern-only Google links stated honestly in the post; the Facebook-mafia list was likewise trimmed to five verified companies at $279B. Distinguish aggregates from the subject's own share — Nvidia's $217B was the full size of rounds it joined, not its own checks — and keep unlike quantities apart: registered fleet is not cars actively carrying riders, and design capacity (Optimus line built for 1M/year) is not current output.
 
 - Attribute an unconfirmed claim in the hook and on the cover, not just in the flags, and separate it from what is confirmed. Dec 13 Tesla Optimus sprint: hook and cover subhead said reported/not confirmed by Tesla (Crypto Briefing citing a Kalshi post), the breakdown then gave Tesla's confirmed Fremont production and timeline, and no BREAKING or JUST IN marker was used. An unconfirmed single-source claim the user overrides in still posts hedged.
+
+- Schedule a follow-up check when an unverified claim goes live on the user's marker direction, and report what that check finds. Dec 15 JEPA claim: the user directed BREAKING, the post stated plainly that no paper, code or weights were public yet, and a Dec 18 check was set for a release or a credible debunk. A user directed marker is not verification, so never present it as verification and never upgrade the claim later without the check.
 
 - Verify titles, deal status and quote attribution the same way, and never upgrade them later. Hassabis is Google DeepMind co-founder and chair, not CEO; Nvidia's Hugging Face acquisition had not closed; a county vote on a draft agreement is not a signed deal or money spent (Dec 14 Project Primrose: post said "voted today", $8B as a draft floor, OpenAI unsigned — never "approved" or "investing $8B"); the Collison speed quote has no primary source, so no essay or interview may be claimed for it. Check current facts before correcting the user — his news awareness was fresher than the assistant's priors twice on Dec 10-11.
 
@@ -162,15 +168,13 @@
 
 - Record the live URL, the format, the cover, the posting time and the first engagement numbers in the goal workspace after every post.
 
-- Compare formats at the end of the week, such as with image, text only and with cover, and report the winner and the loser on views and content interactions.
-
 - Add every new mistake to the lessons file in this skill, with the date, what went wrong and the rule that now prevents it.
 
 - When the user corrects something, reflect on the mistake in the reply: name what went wrong and why, not just fix it silently. He asked for this explicitly Dec 11.
 
 - Never announce a fix or rule as applied until the edit is actually made and verified in the file. On Dec 12 the inline-tag rule was announced before the skill edit landed and had to be walked back.
 
-- If LinkedIn drops the session or errors mid-post, sign back in with the saved login, confirm the post is not already live, then recreate it once. Dec 12: the session expired during the Concept and NSPM-19 posts (NSPM-19 failed on image upload); both were confirmed not live before recreating, so only one copy of each went out. Dec 13 the same recovery held for the Nvidia venture and LeoLabs posts (signed out mid-draft, no verification code requested). If the composer itself is corrupted — mention dropdown failing, session hanging, as on the Dec 12 Gemini post — discard the draft and restart fresh rather than fighting it: upload the image first, then type the text with a space before each @ so the inline mention picker triggers cleanly. Exception, Dec 14: if typing with an image attached strips every space from the text (reproducible that day), remove the image, type paragraph by paragraph with the inline mentions, then re-attach the same image before posting, and verify spacing on the live post.
+- If LinkedIn drops the session or errors mid-post, sign back in with the saved login, confirm the post is not already live, then recreate it once. Dec 12: the session expired during the Concept and NSPM-19 posts (NSPM-19 failed on image upload); both were confirmed not live before recreating, so only one copy of each went out. Dec 13 the same recovery held for the Nvidia venture and LeoLabs posts (signed out mid-draft, no verification code requested). Dec 14-15 the drop repeated at least five times, including the browser itself being lost and the run moving to a new browser mid-task (Primrose Dec 14, Kara Dec 14, Cloudflare Dec 15) and one first sign-in attempt that did not complete and then succeeded on an immediate retry in the same task (God mode Dec 14). Treat a lost browser the same as a dropped session: sign back in once in the new browser, retry a sign-in attempt that did not complete once before giving up, re-upload the image first, then type the text. If the composer itself is corrupted — mention dropdown failing, session hanging, as on the Dec 12 Gemini post — discard the draft and restart fresh rather than fighting it: upload the image first, then type the text with a space before each @ so the inline mention picker triggers cleanly. Exception, Dec 14: if typing with an image attached strips every space from the text (reproducible that day), remove the image, type paragraph by paragraph with the inline mentions, then re-attach the same image before posting, and verify spacing on the live post.
 
 - Push corrections and reflections to this skill and to GitHub once a day at night, not continuously as each one happens. The user set this Dec 11 ("You should be doing it once a day at night"): the nightly sync reviews the day, updates the skill, pushes, and reports only when something was pushed or the push failed.
 
@@ -185,6 +189,10 @@
 - Push skill updates to GitHub in the nightly sync, using the GitHub connector snapshot push. Record the commit SHA in the adjacent sync file. Do not push local sync metadata.
 
 - Leave the empty auto generated README.md from initialization alone.
+
+## References
+
+- [Lessons Dec 9-15](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
 
 ## Available connectors
 
