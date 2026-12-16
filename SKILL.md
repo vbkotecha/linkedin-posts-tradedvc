@@ -4,7 +4,13 @@
 
 - Confirm the topic and subject before drafting. Think through what the post is actually about first. A screenshot or link the user sends is a pointer to a topic, not necessarily the subject: on Dec 11 he sent an analyst's ride post meaning talk about Nvidia self-driving, and the draft wrongly centered the analyst ("Not this walter guy bro"). When the subject could be the company or product versus the person or post in the screenshot, the company or product is the subject unless he says otherwise. State the topic back in one line when presenting the draft, so a wrong subject is caught before posting. When he narrows a sent item ("Just the last part", Dec 14 God-mode 128-subagents draft), draft only that slice and exclude the rest of the screenshot, even if the excluded part is also fresh.
 
-- Write original words in the user's software factory voice and never copy another creator's post word for word.
+- Before drafting around a person in a screenshot, verify that person's identity and employer from their profile, never from a pronoun, thread position or nearby context. Dec 15-16 this was missed twice on the same screenshot: Muse assigned Anthropic employment to Eloise, who said her own livelihood may be obsoleted, when Tao Lin, who replied with the slow-down warning, is the Anthropic one. He deleted the post and had to correct it twice. When the framing depends on who works where, check each named person first, and when he says delete and recreate, delete and recreate instead of editing in flight.
+
+- Write original words in the user's software factory voice and never copy another creator's post word for word. That includes third-party book notes: Dec 16 he asked to get and post BookNote's actual pages instead of screenshots, and the answer is to build original notes in a clean book-page style with his angle, never pull and repost someone else's pages as his.
+
+- Report the facts in your own structure; do not echo how the source post was written. Dec 16, on the Gemini Decision 2 draft, he corrected a draft that mirrored the source: "Just report it, no need to echo the how the original post was written." Reorder around his angle, not the source's sequence of claims.
+
+- End every post with a CTA: a real question readers can answer, or a save prompt on saveable formats. Check the closing line before posting, in every format including text-only. Dec 16 post #90 (OpenAI math claims) went live ending on a statement and he flagged it: "Where's the cta?" A statement close is not a CTA. The CTA must also be specific to the topic and the company's actual shift, never generic: Dec 16 he called #95's trust-in-production CTA "too generic" because Devin is now centered around outcomes, so the question has to name that shift (priced on outcomes, not seats — what does a team buy anymore?).
 
 - Take only the topic and the structure from Guillermo Flor and Ruben Dominguez Ibar, plus YC launches the user points to.
 
@@ -32,7 +38,7 @@
 
 - Verify the original announcement date, not the republication date. Concept came out of stealth Dec 8, not Dec 11 when coverage republished it; the draft stated Dec 8 plainly with no urgency marker. Check the press-release dateline or the company's own post before calling news fresh.
 
-- Use the Flor structure for every draft, with a big news hook first, a short plain English takeaway, a numbered breakdown of three to four points, and a question at the end.
+- Use the Flor structure for news drafts, with a big news hook first, a short plain English takeaway, a numbered breakdown of three to four points, and a question at the end. Rotated formats under "Vary the formats" keep their own shape.
 
 ## Hooks
 
@@ -56,7 +62,7 @@
 
 - Keep the draft short but not too short, easily understandable, and tied to the user's angle on infra, automation and software factories. Keep jargon out of the post text — no routing schemes, interconnect specs, TFLOPs or kernel-level numbers. Any caveat goes in plain English ("early systems, short tests, best-case number"). Keep the full technical detail in the draft's accuracy flags only, never in the post. User called the Vera Rubin draft "too technical" Dec 11 and had it simplified on exactly these grounds.
 
-- Verify every number against the source page or screenshot before you quote it, and flag numbers that come only from the company itself as company reported and not independently reproduced. Fresh-check and browser-read figures can be wrong: Dec 15 the first Oracle figures read in the browser were wrong against Oracle's own release (cloud infrastructure +146% to $10.0B, revenue +38% to $22.09B), so verify earnings and deal figures against the primary release before drafting, not the creator post or the browser summary.
+- Verify every number against the source page or screenshot before you quote it, and flag numbers that come only from the company itself as company reported and not independently reproduced. Fresh-check and browser-read figures can be wrong: Dec 15 the first Oracle figures read in the browser were wrong against Oracle's own release (cloud infrastructure +146% to $10.0B, revenue +38% to $22.09B), so verify earnings and deal figures against the primary release before drafting, not the creator post or the browser summary. Before calling a fresh-check topic unverified or stale, check the founder's or company's own post that day: Dec 15 Hyperagent was flagged skip-worthy because the $60M seed looked unverified and November-dated, but Howie Liu himself had announced the $60M seed and Hyperagent 2.0 that day and the first search had missed it. His "Post it" override was right, so a missed first search is not proof a claim is unverified.
 
 - Never speculate about an unnamed party to a deal. Dec 15 Cloudflare's $8.6B seven-year agreement was with an unnamed leading US AI company; the post kept the customer unnamed and guessed at no identity in the hook, breakdown or cover. An unnamed counterparty stays unnamed until a primary source names it.
 
@@ -74,7 +80,7 @@
 
 - Treat any screenshot or image the user sends as reference only, never as the post image, unless the user explicitly says post the screenshot or that the exact same image is fine. That permission is for that post only and does not change the rule: Dec 14 Donut/Dots he said "The exact same image is also fine", so the leaked concept sheet was cropped from his screenshot and used instead of a code-built cover, with the post calling it a leaked render, not a photo. Crop to the relevant part; do not post the surrounding screenshot UI.
 
-- Show the exact draft text to the user and get approval before you post or schedule it. Approval is per post, never a batch. A "post them all" / "Post all" yes still means post the already-reviewed item now and show the rest as drafts for review before they go out (Dec 12). Never auto post from a scheduled run without that per post review.
+- Show the exact draft text to the user and get approval before you post or schedule it. Approval is per post, never a batch. A "post them all" / "Post all" yes still means post the already-reviewed item now and show the rest as drafts for review before they go out (Dec 12). Never auto post from a scheduled run without that per post review. Narrow exception Dec 15 late IST: for a topic or screenshot the user sends himself, do not add a redundant "Post it?" — he replied "Yes, please stop asking", sent the next screenshot with "Breaking", and that post (#82) went out after being shown, without a separate go. Fresh-check finds still need his per-post go.
 
 - Do not ask whether to draft a post. When a fresh topic is reported, draft it with a cover and show it to the user.
 
@@ -100,9 +106,9 @@
 
 - Leave out any kicker line and any investor or sponsor footer, since those marks belong to other brands and not to the user.
 
-- Show the finished cover to the user and wait for approval before you post it.
+- Show the finished cover to the user and wait for approval before you post it. This applies when the format uses a cover, such as news plus cover. Screenshot and text-only formats have no cover to approve.
 
-- Use big-number inset cards, not charts: matplotlib bars are unreadable at inset size. Measure inset text before building so nothing clips. Check the background photo for a wrong-brand wall logo and for people who would show behind the founder cutout (a background head showed behind the cutout on the Dec 10 Explore cover; later covers used empty rooms), and swap a dark portrait on a dark background for a light-background one before rembg turns it into a black rectangle. Never use a product render as a real photo.
+- Person-led posts show a real photo of the person, like Flor's covers; data posts show an image or graph, but it must not look AI-generated. Dec 16 he rejected a black/lime template Shopify chart ("Looks way too AI-generated, bro"); the redo was a clean white data chart. A standalone data chart is clean and plain, not the cover template restyled. Use big-number inset cards, not charts, inside covers: matplotlib bars are unreadable at inset size. Measure inset text before building so nothing clips. Check the background photo for a wrong-brand wall logo and for people who would show behind the founder cutout (a background head showed behind the cutout on the Dec 10 Explore cover; later covers used empty rooms), and swap a dark portrait on a dark background for a light-background one before rembg turns it into a black rectangle. Never use a product render as a real photo.
 
 - When adding an entry to the build cover script, anchor the edit on a unique surrounding block, never a bare bracket; a bare-anchor edit Dec 11 inserted the Flora entry inside another function and broke the file.
 
@@ -126,13 +132,15 @@
 
 - Delete a post at once when the user asks, verify the link then shows post not found, and do not repost it with the same wrong image.
 
+- Do not edit a live post in flight while the user is still judging drafts. Show the new draft first and wait. Dec 15-16 he asked "show me the new draft", then said "This one was better" about the earlier version, while edits kept starting in the background. When he says an earlier version was better, stop the edit, keep or restore that exact version, and do not build another variant. When he says delete and recreate, do that instead of editing the live post.
+
 - Execute and verify any scheduling step at the moment it is promised. Palantir missed its Dec 10 5pm PT slot because it was never actually queued in LinkedIn's scheduler after being promised. Never say a post is scheduled until the queueing is confirmed.
 
 - If a scheduled post is missed or fails to publish, retry it once immediately in a fresh browser session. Check Gmail for any LinkedIn verification code with the search in:anywhere from:security-noreply@linkedin.com. The code does arrive in vbkotecha@gmail.com even when a run claims it did not. Pass the protected code reference to the browser. If the retry also fails, flag the miss to the user plainly with the reason and never stay silent about a missed post. On Dec 9 Tesla failed at 12:30pm PT on a code step and a retry at 12:34pm PT succeeded at 12:39pm PT with no code asked.
 
 ## Keep the cadence and the timing
 
-- Freshness wins over spacing. Post numerous times per day when the content is fresh, even if that breaks the old 3x per week and 24h apart rule.
+- Topic scale beats freshness (qualified Dec 16, superseding the older freshness-wins rule for fresh-check selection): fewer, bigger posts. Dec 16 analytics showed 289,456 impressions in 7 days but a cliff after Dec 13 (daily adds fell to +9.6k, +6k, +0.6k), with three big-company/huge-number posts (Nvidia H200 75,806, Anthropic $5.8B 57,856, Google mafia $1.25T 50,921) making 64% of impressions while small/niche posts died at 73-228, and 5+ posts a day likely cannibalizing each other. He approved cutting volume and raising the bar; his per-post "go" still ends the debate for an item he picks. The Dec 16 stale-posts verdict said the same from the other side: stale/compilation median 252 impressions vs fresh median 434, so stale does not kill a post, small scale does — freshness is the tiebreaker, not the filter, and small/niche stale topics stay skipped.
 
 - Never post a batch all at once. Space approved posts throughout the day, one at a time, and verify each live post before starting the next one. Run one browser posting task at a time.
 
@@ -150,15 +158,21 @@
 
 - Never copy a post word for word. Report topic, hook and key facts only, and never post automatically from a check. Drafts need the user's approval first.
 
-- Stay silent when a check finds nothing new. If LinkedIn shows a sign-in or auth wall at the start or mid-run, re-sign in once with the saved login, checking Gmail for a verification code if one is requested, then continue with the remaining sources (user changed this rule Dec 11 after a blocked run). Only one re-sign-in per run; if it fails again or a needed code cannot be found, stop and report once, naming which sources went unchecked (Dec 13 12:50 IST: Flor read, a second auth wall stopped Rubén and YC; the next check recovered).
+- Read the LinkedIn journal (linkedin-journal.md in the goal files) before each fresh check and surface only scale-clearing topics; stay silent on small niche raises instead of pitching skip lists. Stay silent when a check finds nothing new. If LinkedIn shows a sign-in or auth wall at the start or mid-run, re-sign in once with the saved login, checking Gmail for a verification code if one is requested, then continue with the remaining sources (user changed this rule Dec 11 after a blocked run). Only one re-sign-in per run; if it fails again or a needed code cannot be found, stop and report once, naming which sources went unchecked (Dec 13 12:50 IST: Flor read, a second auth wall stopped Rubén and YC; the next check recovered).
 
-## Vary the formats (PAUSED)
+## Vary the formats (UNPAUSED 2026-12-15)
 
-- Format variation is paused by the user on 2026-12-09 evening. Hold off on varying formats for now. Default to the code built cover format until he says otherwise. The end of week format comparison is on hold too.
+- Format variation was paused 2026-12-09, then explicitly unpaused by the user 2026-12-15: "Try mixing up topics and formats of my posts. Right now they are all news + opinion + AI image. We can gather some data on which formats actually work and for what. We have one week's worth of data where we posted the same format, but now it's time to switch it up."
 
-- The plan below resumes only when he says so.
+- Rotation: news + code-built cover (control), screenshot + take, text-only opinion, saveable list/framework, data compilation, personal/build-in-public. Tag each post's format and compare after a week of rotation on impressions, comments, and saves.
 
-- Rotate formats across posts so the end of week comparison has real data. Use code built cover, real screenshot, text only, repost with an original take, and video only when clip material exists.
+- Saves (Dan Johnson tip relayed by user 2026-12-15): design for saves — checklists people will use later, named frameworks, verified numbers worth referencing, stealable config snippets (model: the 128-subagents AGENTS.md line), job listings on startup-raise posts, ranked lists, "steal this" templates. Explicit save prompts only sparingly.
+
+- Daily original opinions (user Dec 16): research every day, then bring original opinions in his software-factory voice, drawing on what past posts taught. From the first batch he rejected the code-review-is-the-bottleneck thesis and liked skills as engineering artifacts, the job becoming factory owner, and the saveable factory checklist; he widened the lane beyond factories to great reset, post-AI world, surveillance/NSA, obliterated models, JEPA, agentic robotics, and bits about life or quotes from famous people. Do not re-pitch the rejected thesis.
+
+- Saves and sends are concentrated, so build for them deliberately (Dec 16 analytics: 116 saves and 38 sends in 7 days, the top 9 posts by engagement holding 98 saves and 34 sends). The working shape: big-company/huge-number hook for reach, a named 2-3 word frame, a list of 3-5 verified numbers readers cannot reconstruct as the save asset, a frame-specific CTA, and an occasional manager-forward send trigger. Track saves per 1k impressions in the journal; cut small raises, incremental product news and generic CTAs.
+
+- Comment replies: on 2026-12-15/16 all substantive comments across 84 posts were inventoried (45 comments, none previously replied to) and 37 replies posted, short/specific/human, skipping hashtag spam, image-only, and long self-promo. Keep replying to new comments in that style.
 
 - Make a repost a repost plus a short original take in the user's voice, never a bare reshare and never a copy of the original post.
 
@@ -166,7 +180,9 @@
 
 ## Learn from each post
 
-- Record the live URL, the format, the cover, the posting time and the first engagement numbers in the goal workspace after every post.
+- Record the live URL, the format, the cover, the posting time and the first engagement numbers in the goal workspace after every post. Keep the journal current with impressions by post, format and topic scale — he ordered it Dec 16 ("Make sure to have a journal where you're noting these things down") and the fresh-check bar reads from it.
+
+- Track audience daily, triage stays manual (Dec 16): connection requests received, accepted connections, new followers, and who likes/reacts to and comments on each post, so a connection can be tied to the post it came from (Jimmy Ding had liked the hash-tables post; a check that missed the like wrongly left his source unattributed). Never accept or decline requests for him — he said "I'll keep it manual" after requests blew up post-banner, close to his ICP.
 
 - Add every new mistake to the lessons file in this skill, with the date, what went wrong and the rule that now prevents it.
 
@@ -182,6 +198,20 @@
 
 - Re-read this skill before the next LinkedIn post, and update it when a lesson in the references file is not yet in the main rules above.
 
+## LinkedIn banner
+
+- Build the banner in code like the covers, never as an AI-generated image. The live banner is v30 dark: "SOFTWARE" in white, beefy lime "FACTORIES", tagline "Fully autonomous software factories, end to end." He called v30 the best after roughly 30 iterations and rejected v31, so stop at the version he calls best instead of uploading one more variant.
+
+- His taste words mean what his reactions defined, not the generic reading. Professional sexy means bright, bold and obvious, filling the space. It does not mean italic shear (Fast and Furious), an editorial serif (Gothic), sticker shadows (kindergarten) or a restrained muted palette. Give a blunt pick with a reason when he asks which version wins or looks desperate, instead of generating another variant.
+
+- Never put these in the banner: "I build" (he flagged that it looks desperate, because the headline already says he builds them), a proof or resume strip of employers and places, terminal imagery (he does not use the terminal), a literal factory, datacenter, conveyor belt or workflow boxes such as "plan, code, test, ship" (that reads as a physical factory or a Cursor command, not a fully autonomous software factory doing end to end engineering, SRE, observability, CI/CD, releases and go to market), or a generic stock metaphor anyone could use.
+
+- Take layout inspiration only from Dan Johnson's minimal banner, not its illustration style. Copying its cream background and hand-drawn skyline literally produced v1, which he called total shit, and the datacenter photo v2 was way too AI-generated.
+
+- Use a font in the YappaCall family. He pointed at YappaCall's website font when the serif version read as Gothic, and Manrope was identified as that display font. Keep the text inside the mobile safe zone, shifted right and up, because the mobile crop eats the left side and the profile photo covers the subline, and verify the crop on the live profile before calling it done.
+
+- Upload through the desktop banner editor, never mobile, because the mobile editor corrupts uploads. Verify the saved banner in the editor and on the profile page after saving.
+
 ## Keep it on GitHub
 
 - Mirror this skill to the public repo vbkotecha/linkedin-posts-tradedvc on main, including SKILL.md, skill.yaml and the lessons file.
@@ -192,7 +222,7 @@
 
 ## References
 
-- [Lessons Dec 9-15](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
+- [Lessons Dec 9-16](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits and banner loop. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
 
 ## Available connectors
 
