@@ -22,6 +22,8 @@
 
 - Treat "tacky" as a final veto too, and do not resurrect the topic with a rewrite. The Tom Brown Anthropic share-gift draft was skipped Dec 12 as tacky even after a tighter rewrite: philanthropy and wealth-distribution framing is off-lane even when fresh and big.
 
+- When he tells you to forget a topic, drop it from the queue entirely and do not re-pitch it. Dec 16: "Forget about Shopify" killed the rewritten Shopify PR-volume draft (#98) even after the chart was corrected.
+
 - Analyst initiations and price targets are not news, and an incremental UI merge is boring even from a frontier lab. Dec 15: the Goldman Sachs Anthropic Buy initiation ($164 target) was skipped as analyst noise, and OpenAI merging ChatGPT Chat + Work into one experience was skipped as incremental UI announced alongside the already-posted Skydive. Do not re-pitch either without a new angle.
 
 - An explicit user override beats the niche, US-only and freshness filters for that item only. Lockheed lunar power beaming went ahead Dec 11 on "Just do it. It's cool", Nscale (UK) because he sent it, the Dec 5 post-quantum statement on "Draft it anyway", and the AI-defense valuation compilation despite no fresh announcement. Flag the conflict once, then draft it, state the real dates plainly, and use no BREAKING or JUST IN marker for old news or a compilation. Dec 13 "Go for all" overrode skip recommendations on five stale, repetitive or unconfirmed topics at once (Nvidia venture surge, Tesla Robotaxi Miami, unconfirmed Tesla Optimus sprint, LeoLabs, Google mafia) — each was still drafted and shown individually for review before his "Go" posted them in order. A batch override is not batch approval. Dec 14 the same applied singly: the OpenAI Donut/Dots device (consumer hardware, normally the "boring" veto) and the Astra-vs-Fable token-efficiency post (overlapping the Dec 12 Astra cost post, Dec 11-12 data) both went live on his "go" after the boring/overlap flags were stated once. Flag boring, stale or overlapping once, then his word ends it for that item.
@@ -31,6 +33,8 @@
 - Treat pasted third-party material as material to verify, not as the user's claim or a post order. Split what is real from what is invented plainly before drafting any verified version. On Dec 11 a pasted X thread added a "Model 8", recursive self-improvement and a state takeover to Anthropic's real Model 7 paper; none of that was in the paper. A prediction-market percentage is not news either.
 
 - Use positive framing about every company and never write negativity about a company. Drop any business model critique, tension or question about whether it is a good business, even when the source post raises it. Negative data is framed around the positive fix, not the failing company: the Dec 14 patch-gap draft (<3h attacker access vs 43-day median patch, 344x; Microsoft/Verizon) led with automation as the answer and named no company negatively. A negative event with no such angle (Meta outage, Dec 14) is skipped, not spun.
+
+- A user-directed negative story is a one-off override, not a repeal of positive-only framing. Dec 17 he directed the DOJ/NemesIIS breach post (#101) after noting the source post's engagement and asked for the version "as close to the original as possible" with a same/similar image. That direction covers the topic and a similar image type; it does not override the own-words/own-structure rule, so the post still reported the facts in his structure (separating the Infrawatch, Huntress and SOCRadar counts by source instead of merging them) with a similar DOJ-seal/HACKED image, not the source's exact text or image. The next negative event still needs its own direction or a positive-fix angle.
 
 - Write posts in American English. Use math not maths and use American spellings throughout.
 
@@ -80,7 +84,7 @@
 
 - Treat any screenshot or image the user sends as reference only, never as the post image, unless the user explicitly says post the screenshot or that the exact same image is fine. That permission is for that post only and does not change the rule: Dec 14 Donut/Dots he said "The exact same image is also fine", so the leaked concept sheet was cropped from his screenshot and used instead of a code-built cover, with the post calling it a leaked render, not a photo. Crop to the relevant part; do not post the surrounding screenshot UI.
 
-- Show the exact draft text to the user and get approval before you post or schedule it. Approval is per post, never a batch. A "post them all" / "Post all" yes still means post the already-reviewed item now and show the rest as drafts for review before they go out (Dec 12). Never auto post from a scheduled run without that per post review. Narrow exception Dec 15 late IST: for a topic or screenshot the user sends himself, do not add a redundant "Post it?" — he replied "Yes, please stop asking", sent the next screenshot with "Breaking", and that post (#82) went out after being shown, without a separate go. Fresh-check finds still need his per-post go.
+- Show the exact draft text to the user and get approval before you post or schedule it, in full for every draft, never as one-line summaries: Dec 16 he said "show me the others" and got summaries until a full queue pack was built, and a summary cannot get his per-post go. Approval is per post, never a batch. A "post them all" / "Post all" yes still means post the already-reviewed item now and show the rest as drafts for review before they go out (Dec 12). Never auto post from a scheduled run without that per post review. Narrow exception Dec 15 late IST: for a topic or screenshot the user sends himself, do not add a redundant "Post it?" — he replied "Yes, please stop asking", sent the next screenshot with "Breaking", and that post (#82) went out after being shown, without a separate go. Fresh-check finds still need his per-post go.
 
 - Do not ask whether to draft a post. When a fresh topic is reported, draft it with a cover and show it to the user.
 
@@ -122,6 +126,8 @@
 
 - Verify a tag resolves to the right company before publishing, especially for common names: Zo Computer had to resolve to the Brooklyn zo.computer company (pegasus logo), not another "Zo". If no company page can be verified, leave the company untagged rather than tagging a lookalike (Concept and Mecka, Dec 12). Only tag companies actually named in the post text — xAI was dropped from the Dec 12 Musk post because it was never mentioned. Check for duplicate tags before publishing; the Runlayer tag appeared twice Dec 12 and had to be edited out after posting.
 
+- Before posting, run a final check on the exact text against the CTA, own-structure and figure rules above, and apply any correction he has already given. Dec 16 both were missed in flight (#90 no CTA, #94 mirrored the source) and he caught them.
+
 - Publish to Anyone for global visibility, then open the live post page and verify the text, the blank lines, the company tag and the cover image.
 
 - Send the user only the live LinkedIn link after a post goes out, with no extra summary.
@@ -140,7 +146,11 @@
 
 ## Keep the cadence and the timing
 
-- Topic scale beats freshness (qualified Dec 16, superseding the older freshness-wins rule for fresh-check selection): fewer, bigger posts. Dec 16 analytics showed 289,456 impressions in 7 days but a cliff after Dec 13 (daily adds fell to +9.6k, +6k, +0.6k), with three big-company/huge-number posts (Nvidia H200 75,806, Anthropic $5.8B 57,856, Google mafia $1.25T 50,921) making 64% of impressions while small/niche posts died at 73-228, and 5+ posts a day likely cannibalizing each other. He approved cutting volume and raising the bar; his per-post "go" still ends the debate for an item he picks. The Dec 16 stale-posts verdict said the same from the other side: stale/compilation median 252 impressions vs fresh median 434, so stale does not kill a post, small scale does — freshness is the tiebreaker, not the filter, and small/niche stale topics stay skipped.
+- Topic scale beats freshness (qualified Dec 16, superseding the older freshness-wins rule for fresh-check selection): fewer, bigger posts. Dec 16 analytics showed 289,456 impressions in 7 days but a cliff after Dec 13 (daily adds fell to +9.6k, +6k, +0.6k) while small/niche posts died at 73-228, and 5+ posts a day likely cannibalizing each other. He approved cutting volume and raising the bar; his per-post "go" still ends the debate for an item he picks. The Dec 16 stale-posts verdict said the same from the other side: stale/compilation median 252 impressions vs fresh median 434, so stale does not kill a post, small scale does — freshness is the tiebreaker, not the filter, and small/niche stale topics stay skipped.
+
+- Cap volume at 1-2 posts a day, spaced in the US morning, and hold approved drafts for that window instead of posting on IST time (Dec 17). The Dec 17 metrics check found 236,545 impressions in 7 days with Dec 11-13 producing about 88% of it, daily impressions down to about 1,808 partial on Dec 17, followers 1,257, 97% of reach out-of-network, and recent posts (DOJ 17, YC Top 100 111, Cognition 46) near zero while the broad hash-tables post reached 9,574 with 10 saves. Diagnosis: breakout decay plus volume cannibalization (14 items labeled Dec 16, 10 labeled Dec 15) and insider/repetitive topics. Agreed response: 1-2 a day max, broad ownership/money hooks, numbered save lists. Drafts #102 (Tax AI Data Centers Act) and #103 (OpenAI IPO) were held to the morning of Dec 18 US time, #103 first and #102 spaced after, rather than posted that night IST.
+
+- Verify remembered performance figures against the signed-in top-posts list before citing them in a strategy read or the journal. Dec 17 that check found no Anthropic-deal post at about 57k impressions in the Nov 20-Dec 17 list, so the remembered Anthropic $5.8B deal figure of 57,856 was unverified and likely misremembered; the actual 28-day ranking was Nvidia ownership 75,834, Cloudflare lava lamps 65,118, Google mafia 51,069, Palantir/Thinking Machines 48,498, then hash tables 9,574. A remembered number is not analytics.
 
 - Never post a batch all at once. Space approved posts throughout the day, one at a time, and verify each live post before starting the next one. Run one browser posting task at a time.
 
@@ -157,6 +167,8 @@
 - Exclude anything already posted or drafted. Check the Dec 9 draft files and the seen list in the goal workspace first, and append every new URL reported there.
 
 - Never copy a post word for word. Report topic, hook and key facts only, and never post automatically from a check. Drafts need the user's approval first.
+
+- Size alone does not clear the scale bar if the event is no longer live. Dec 17 fresh checks verified two huge Rubén topics stale and did not draft them: Tesla/SpaceX ~$3.5T (merger talks had ended Dec 7) and Nvidia/TSMC at 19% of revenue (2025 annual-report material reported Feb 2026). Check that a big-number story is still current, not just big, before surfacing it.
 
 - Read the LinkedIn journal (linkedin-journal.md in the goal files) before each fresh check and surface only scale-clearing topics; stay silent on small niche raises instead of pitching skip lists. Stay silent when a check finds nothing new. If LinkedIn shows a sign-in or auth wall at the start or mid-run, re-sign in once with the saved login, checking Gmail for a verification code if one is requested, then continue with the remaining sources (user changed this rule Dec 11 after a blocked run). Only one re-sign-in per run; if it fails again or a needed code cannot be found, stop and report once, naming which sources went unchecked (Dec 13 12:50 IST: Flor read, a second auth wall stopped Rubén and YC; the next check recovered).
 
@@ -182,7 +194,7 @@
 
 - Record the live URL, the format, the cover, the posting time and the first engagement numbers in the goal workspace after every post. Keep the journal current with impressions by post, format and topic scale — he ordered it Dec 16 ("Make sure to have a journal where you're noting these things down") and the fresh-check bar reads from it.
 
-- Track audience daily, triage stays manual (Dec 16): connection requests received, accepted connections, new followers, and who likes/reacts to and comments on each post, so a connection can be tied to the post it came from (Jimmy Ding had liked the hash-tables post; a check that missed the like wrongly left his source unattributed). Never accept or decline requests for him — he said "I'll keep it manual" after requests blew up post-banner, close to his ICP.
+- Track audience daily, triage stays manual (Dec 16): connection requests received, accepted connections, new followers, and who likes/reacts to and comments on each post, so a connection can be tied to the post it came from (Jimmy Ding had liked the hash-tables post; a check that missed the like wrongly left his source unattributed). Recheck the reactor list fresh before attributing a connection's source or saying someone did not react, since a like can land after an earlier snapshot. Never accept or decline requests for him — he said "I'll keep it manual" after requests blew up post-banner, close to his ICP.
 
 - Add every new mistake to the lessons file in this skill, with the date, what went wrong and the rule that now prevents it.
 
@@ -222,7 +234,7 @@
 
 ## References
 
-- [Lessons Dec 9-16](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits and banner loop. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
+- [Lessons Dec 9-17](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits and banner loop. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
 
 ## Available connectors
 

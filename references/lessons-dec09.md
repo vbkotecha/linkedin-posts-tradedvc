@@ -1,4 +1,4 @@
-# Lessons Dec 9-16 2026
+# Lessons Dec 9-17 2026
 
 ## Screenshot posted by mistake
 
@@ -133,3 +133,17 @@
 - Daily original opinions from daily research: code-review-bottleneck thesis rejected; skills as artifacts, factory-owner job and saveable checklist liked; lane widened to great reset, post-AI world, surveillance/NSA, obliterated models, JEPA, agentic robotics, life bits and famous quotes.
 - Audience tracking is daily and read-only: requests received/accepted, new followers, likers and commenters per post (Jimmy Ding's like on the hash-tables post tied his connection to it after a check missed it). Triage stays manual; never accept for him.
 - BookNote pages are not reposted as his even when asked; build original notes in that style instead.
+
+## Dec 16 2026, evening — full drafts on request, reactor recheck, dropped topics
+
+- "Show me the others" means full text: when he asked to see the remaining drafts he got one-line summaries, which are not reviewable. Show each draft in full so per-post review can happen.
+- Reactor lists are snapshots: the Jimmy Ding check reported no like on the hash-tables post and left his connection unattributed; he corrected it ("He liked that post"). Recheck the reactor list fresh before asserting nobody reacted or attributing a connection source.
+- Pre-post check: #90 went live with no CTA and #94 mirrored the source structure even after his "just report it" correction landed, so both checks (specific CTA present, own structure) now run on the exact text immediately before posting, not after.
+- "Forget about Shopify" (Dec 16): a topic he tells you to forget is dropped from the queue entirely, even after a rewrite and chart correction, and is not re-pitched.
+
+## Dec 17 2026 — negative-story override, metrics correction, US-morning cap
+
+- One-off negative override: user directed the DOJ/NemesIIS breach post (#101, live first, then #100 YC Top 100) as an exception to positive-only framing after noting the source post's engagement, asking for the version "as close to the original as possible" with a same/similar image. Muse posted its own-structure version with a similar DOJ-seal/HACKED image, not the source's exact text/image, separating the Infrawatch/Huntress/SOCRadar counts by source and fixing #100 to name the five newest YC companies. Rule: his direction covers topic and similar image type; own-words/own-structure still holds, and positive-only still governs the next negative event.
+- Metrics correction: Dec 17 signed-in check found no Anthropic-deal post at ~57k impressions in the Nov 20-Dec 17 top-posts list, so the remembered Anthropic $5.8B / 57,856 figure was unverified and likely misremembered. Actual 28-day ranking: Nvidia ownership 75,834, Cloudflare lava lamps 65,118, Google mafia 51,069, Palantir/Thinking Machines 48,498, hash tables 9,574. Verify remembered performance figures against the top-posts list before citing them.
+- Volume cap and timing: 236,545 impressions/7d, Dec 11-13 about 88% of it, daily down to ~1,808 partial Dec 17, followers 1,257, 97% out-of-network, recent posts near zero (DOJ 17, YC Top 100 111, Cognition 46) vs hash tables 9,574/10 saves. Diagnosis: breakout decay, volume cannibalization (14 items Dec 16, 10 Dec 15), insider/repetitive topics. Agreed: 1-2 posts/day max, spaced US morning, broad ownership/money hooks, numbered save lists; #102 Tax AI Data Centers Act and #103 OpenAI IPO held to Dec 18 US morning, #103 first.
+- Big but stale is still stale: Dec 17 fresh checks did not draft Tesla/SpaceX ~$3.5T (merger talks ended Dec 7) or Nvidia/TSMC 19% of revenue (2025 annual-report material, Feb 2026) despite scale-clearing size; Cyera $1B/$20B logged below the bar.
