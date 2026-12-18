@@ -1,4 +1,4 @@
-# Lessons Dec 9-17 2026
+# Lessons Dec 9-18 2026
 
 ## Screenshot posted by mistake
 
@@ -147,3 +147,13 @@
 - Metrics correction: Dec 17 signed-in check found no Anthropic-deal post at ~57k impressions in the Nov 20-Dec 17 top-posts list, so the remembered Anthropic $5.8B / 57,856 figure was unverified and likely misremembered. Actual 28-day ranking: Nvidia ownership 75,834, Cloudflare lava lamps 65,118, Google mafia 51,069, Palantir/Thinking Machines 48,498, hash tables 9,574. Verify remembered performance figures against the top-posts list before citing them.
 - Volume cap and timing: 236,545 impressions/7d, Dec 11-13 about 88% of it, daily down to ~1,808 partial Dec 17, followers 1,257, 97% out-of-network, recent posts near zero (DOJ 17, YC Top 100 111, Cognition 46) vs hash tables 9,574/10 saves. Diagnosis: breakout decay, volume cannibalization (14 items Dec 16, 10 Dec 15), insider/repetitive topics. Agreed: 1-2 posts/day max, spaced US morning, broad ownership/money hooks, numbered save lists; #102 Tax AI Data Centers Act and #103 OpenAI IPO held to Dec 18 US morning, #103 first.
 - Big but stale is still stale: Dec 17 fresh checks did not draft Tesla/SpaceX ~$3.5T (merger talks ended Dec 7) or Nvidia/TSMC 19% of revenue (2025 annual-report material, Feb 2026) despite scale-clearing size; Cyera $1B/$20B logged below the bar.
+
+## Dec 17-18 2026 — rushed plain posts, spacing, reshare without thoughts
+
+- Rush override waives cadence, not quality: "No need to space it just post that shit" (Dec 17) produced plain text-only posts with inconsistent spacing around mentions and numbers; he deleted them ("I deleted those shitty posts"), fixed reposts went out, and on Dec 18 he deleted the Anthropic one and the SailResearch reshare again as really bad. Flag the quality risk once, then still run the image decision, spacing and final checks, and verify the live post before sending its link.
+- Reader-first image decision: "Why aren't you adding images... They're just fucking plain" (Dec 18), then "Always make a decision as to whether or not you should add something to the post or no... think from the perspective of the reader." Every draft states cover, plain photo, clean chart, reshare embed, link, or intentional text-only with reason. The old alternative of posting text-only when no cover was ready contradicted this and was removed.
+- Reshare with thoughts must contain the thoughts: the SailResearch reshare asked for "with thoughts" went out without a proper take; he first said leave it, then deleted it Dec 18. Verify the take in the composer and on the live post before reporting it done.
+- Spacing is checked on the live post, not assumed from the composer: inconsistent spacing in the rushed posts is what he screenshotted and flagged. He asked for programmatic LinkedIn access (Composio writeup delivered, awaiting his connect go) to kill composer corruption; until then the live-page check is the gate.
+- Spoken direction is not dictated copy: for the SailResearch reshare (Dec 17) he said he was speaking his mind aloud and Muse did not have to say what he said. Write the take cleanly in his voice from the idea, never transcribe the spoken wording.
+- Deleted-post ambiguity: Dec 18 he said he deleted "the Anthropic one" and the SailResearch reshare as really bad; which Anthropic post (#104 Conjectures vs #105 valuation) was not disambiguated. Never repost a user-deleted post without a new instruction, and verify each candidate's live status rather than assuming which one is gone.
+- Silent session invalidation: LinkedIn silently invalidated the browser session on three Dec 18 image-post publish attempts for #104 with no CAPTCHA shown; a cooldown plus fresh sign-in let #104 and #105 publish and verify. On repeated silent publish failures, cool down and re-sign in fresh instead of hammering retries, and confirm the post is not already live before recreating it.
