@@ -196,7 +196,7 @@
 
 - Record the live URL, the format, the cover, the posting time and the first engagement numbers in the goal workspace after every post. Keep the journal current with impressions by post, format and topic scale — he ordered it Dec 16 ("Make sure to have a journal where you're noting these things down") and the fresh-check bar reads from it.
 
-- Track audience daily, triage stays manual (Dec 16): connection requests received, accepted connections, new followers, and who likes/reacts to and comments on each post, so a connection can be tied to the post it came from (Jimmy Ding had liked the hash-tables post; a check that missed the like wrongly left his source unattributed). Recheck the reactor list fresh before attributing a connection's source or saying someone did not react, since a like can land after an earlier snapshot. Never accept or decline requests for him — he said "I'll keep it manual" after requests blew up post-banner, close to his ICP.
+- Track audience daily, triage stays manual (Dec 16): connection requests received, accepted connections, new followers, and who likes/reacts to and comments on each post, so a connection can be tied to the post it came from (Jimmy Ding had liked the hash-tables post; a check that missed the like wrongly left his source unattributed). Recheck the reactor list fresh before attributing a connection's source or saying someone did not react, since a like can land after an earlier snapshot. Verify a newest connection's exact name and employer from their profile or a connections search before reporting them, never from a top-of-list glance: Dec 20 the newest connection was reported as "Abhay Chintamani, SWE @ Amazon" and corrected the same day to Abhay Khobragade, Engineering Leader @ Zscaler — the wrong name returned no connections-search match, which is the tell to recheck before publishing the journal entry. Never accept or decline requests for him — he said "I'll keep it manual" after requests blew up post-banner, close to his ICP.
 
 - Add every new mistake to the lessons file in this skill, with the date, what went wrong and the rule that now prevents it.
 
@@ -236,7 +236,7 @@
 
 ## References
 
-- [Lessons Dec 9-18](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits and banner loop. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
+- [Lessons Dec 9-20](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits and banner loop. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
 
 ## Available connectors
 

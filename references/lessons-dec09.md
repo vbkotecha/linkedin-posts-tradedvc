@@ -1,4 +1,4 @@
-# Lessons Dec 9-18 2026
+# Lessons Dec 9-20 2026
 
 ## Screenshot posted by mistake
 
@@ -157,3 +157,8 @@
 - Spoken direction is not dictated copy: for the SailResearch reshare (Dec 17) he said he was speaking his mind aloud and Muse did not have to say what he said. Write the take cleanly in his voice from the idea, never transcribe the spoken wording.
 - Deleted-post ambiguity: Dec 18 he said he deleted "the Anthropic one" and the SailResearch reshare as really bad; which Anthropic post (#104 Conjectures vs #105 valuation) was not disambiguated. Never repost a user-deleted post without a new instruction, and verify each candidate's live status rather than assuming which one is gone.
 - Silent session invalidation: LinkedIn silently invalidated the browser session on three Dec 18 image-post publish attempts for #104 with no CAPTCHA shown; a cooldown plus fresh sign-in let #104 and #105 publish and verify. On repeated silent publish failures, cool down and re-sign in fresh instead of hammering retries, and confirm the post is not already live before recreating it.
+
+## Dec 20 2026 — newest-connection misidentification in audience check
+
+- The Dec 20 IST audience check reported the newest connection as "Abhay Chintamani, SWE @ Amazon"; the same-day PST recheck corrected it to Abhay Khobragade, Engineering Leader @ Zscaler (connected Dec 19) — the reported name returned no results in connections search. Totals were unchanged, but the ICP read was wrong (engineering-leader level, not SWE).
+- Rule: verify a newest connection's exact name and employer from their profile or a connections search before journaling or reporting them; a name with no search match is a misread, not a connection. Same verify-identity discipline as screenshot employers (Dec 15-16) and reactor rechecks (Dec 16), applied to audience tracking.
