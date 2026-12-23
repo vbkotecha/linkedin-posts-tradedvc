@@ -162,3 +162,9 @@
 
 - The Dec 20 IST audience check reported the newest connection as "Abhay Chintamani, SWE @ Amazon"; the same-day PST recheck corrected it to Abhay Khobragade, Engineering Leader @ Zscaler (connected Dec 19) — the reported name returned no results in connections search. Totals were unchanged, but the ICP read was wrong (engineering-leader level, not SWE).
 - Rule: verify a newest connection's exact name and employer from their profile or a connections search before journaling or reporting them; a name with no search match is a misread, not a connection. Same verify-identity discipline as screenshot employers (Dec 15-16) and reactor rechecks (Dec 16), applied to audience tracking.
+
+## Dec 22 2026 — invented chart style, posting started before image approval
+
+- For the user-sent GPT-Ada topic, Muse rushed an invented plain-white list as a "chart" and started posting before he had seen it. He called it really bad and asked how to ensure it does not recur. Root cause: speed over the image gate, plus inventing a style instead of using an approved one.
+- Rule (now in SKILL.md): only the approved cover template, a plain real photo, or a real clean data chart — never invent a new image or chart style to move faster. Build it, thumbnail-check it, show the exact finished image, wait for his explicit go, and only then start posting. Topic approval (including a topic or screenshot he sent himself) is not image approval. If no approved-style image is ready, hold the post. Applied twice the same day: GPT-Ada cover v2 and the Dario Amodei plain photo were both shown first, approved, and went live clean.
+- Same day: draft #107 Claude 5.6 was skipped by him even after an approved-template cover was shown — do not re-pitch it. A skip is final even when the asset is already built.

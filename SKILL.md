@@ -110,7 +110,7 @@
 
 - Leave out any kicker line and any investor or sponsor footer, since those marks belong to other brands and not to the user.
 
-- Show the finished cover to the user and wait for approval before you post it. This applies when the format uses a cover, such as news plus cover. Screenshot and text-only formats have no cover to approve.
+- Show the exact finished image to the user and wait for his explicit go before starting to post, for every image-bearing post whatever the format. Topic approval is not image approval, and a topic or screenshot he sent himself still needs this separate image gate. For an image you build or choose, use only the approved cover template, a plain real photo, or a real clean data chart, and never invent a new image or chart style or layout to move faster. The exceptions stated elsewhere still stand: an exact image he says is fine, a reshare embed, or a link. Build it, inspect it at thumbnail size for hook, readability and clipping, show it, wait for his go, and only then start the browser posting task. If no approved-style image is ready, hold the post. Dec 22 a rushed plain white GPT-Ada list was invented as a chart and posting started before he saw it. He called it really bad and asked how to ensure it does not recur.
 
 - Every draft gets an explicit reader-first image/link decision, stated with the draft: code-built cover, plain real photo, clean chart, reshare embed, or link — or intentional text-only with the reason (opinion/framework). Dec 18 he flagged plain text-only news posts ("They're just fucking plain") and directed thinking from the reader's perspective. Defaulting text-only to move fast was the mistake; text-only is a choice with a stated reason, never the default for news.
 
@@ -236,7 +236,7 @@
 
 ## References
 
-- [Lessons Dec 9-20](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits and banner loop. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
+- [Lessons Dec 9-22](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop and Dec 22 image gate. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
 
 ## Available connectors
 
