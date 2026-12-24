@@ -78,6 +78,8 @@
 
 - Verify titles, deal status and quote attribution the same way, and never upgrade them later. Hassabis is Google DeepMind co-founder and chair, not CEO; Nvidia's Hugging Face acquisition had not closed; a county vote on a draft agreement is not a signed deal or money spent (Dec 14 Project Primrose: post said "voted today", $8B as a draft floor, OpenAI unsigned — never "approved" or "investing $8B"); the Collison speed quote has no primary source, so no essay or interview may be claimed for it. Check current facts before correcting the user — his news awareness was fresher than the assistant's priors twice on Dec 10-11.
 
+- Match the photo to the exact person quoted or named, first name included — same surname and same company is not a match. Dec 24 a user-sent a16z screenshot quoted Sam Altman and John Collison from Stripe Sessions (2023), resurfaced in a post about an hour old; the draft was shown with a plain Patrick Collison photo and held, not posted. Verify the quote/photo pairing and the original date before posting, and put no urgency marker on an old quote just because it resurfaced today.
+
 - Apply a one-line wording correction everywhere at once — post text, cover and accuracy flags — and use neutral, non-judgmental terms. Dec 10-11: "deterministic" not "predictable" for the lava lamps, no "fake breach" label, and "smooth" removed from both the Alpamayo post and its cover.
 
 - Record accuracy flags in the drafts file when a source does not support a figure in the draft.
@@ -236,7 +238,7 @@
 
 ## References
 
-- [Lessons Dec 9-22](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop and Dec 22 image gate. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
+- [Lessons Dec 9-24](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop, Dec 22 image gate and Dec 24 Collison quote/photo pairing. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
 
 ## Available connectors
 
