@@ -1,4 +1,4 @@
-# Lessons Dec 9-20 2026
+# Lessons Dec 9-24 2026
 
 ## Screenshot posted by mistake
 
@@ -174,3 +174,13 @@
 - Dec 23 the Dec 22 image gate held twice: the Intel China AI-chip cover and the SpaceX/Nvidia cover were each shown first, approved with his go, and went live clean with inline tags and spacing verified (2/2 slots that day). Reported figures stayed hedged as reported — Intel commitments nonbinding with no firm orders yet, SpaceX/Nvidia ~$250B a reported expectation, not a signed order. No new rule; the gate and the deal-status hedge are working as written.
 - Dec 23 DeepSeek draft (user-sent photo, plain DeepSeek photo shown, not posted, awaiting go/skip): the break-ins were in simulated web apps, not real companies, and the draft said so plainly. A simulated result is never framed as a real-world one.
 - Dec 24 the user sent an a16z screenshot (about an hour old) quoting Sam Altman and John Collison from Stripe Sessions (2023) on the hard early days at OpenAI and Stripe. The draft was shown with a plain Patrick Collison photo and held, not posted. Rule (now in SKILL.md): match the photo to the exact person quoted, first name included — same surname and same company is not a match, the same class of error as the Dec 15-16 Tao Lin employer mix-up. Verify the pairing and the original (2023) date before posting; a resurfaced old quote gets no urgency marker.
+
+## Dec 24 2026, evening — flat summary drafts rejected
+
+- After the Collison photo correction, he rejected both shown draft texts (DeepSeek and Altman and John Collison): "These draft texts are not that good man". Muse named the mistake in the reply: both were compressed into flat summaries with no voice, no stakes and generic CTAs, even though the skill already required his voice, a stakes hook and a specific CTA. The gap was timing: the quality check ran before posting, not before showing the draft, so weak drafts reached him.
+- Rule (now in SKILL.md): run the draft quality check before showing any draft. It needs his point of view in a takeaway line, concrete stakes, and a CTA that forces a specific tradeoff. If removing his name leaves a neutral summary anyone could post, rewrite before showing. The rewrites that night led DeepSeek with 23 cent cost and minute-scale break-in stakes plus a patch cycle takeaway, and contrasted Altman building with no customers against Collison losing his early team. Neither rewrite was posted that night and both awaited his go or skip, so the rewrite shape is a response to his correction, not yet a proven winner.
+
+## Dec 25 2026 — daily audience summary is noise; routine work runs silent
+
+- The Dec 25 daily audience check found nothing new (0 pending invitations, 1,296 connections and 1,264 followers unchanged from Dec 24, no new reactions or comments) and a routine summary was sent anyway. He replied: "No need to send me this".
+- Rule (now in SKILL.md): track audience daily and journal it silently; send no routine summary, including a nothing-new one. Surface only a failure or blocker that stops the check. Same noise rule he set Dec 24 for routine completion reports ("Do the work but don't tell me that you did" / "Only if it breaks"), which also covers this nightly skill sync: no chat report on success, even when something was pushed.

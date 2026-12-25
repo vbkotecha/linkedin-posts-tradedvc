@@ -12,6 +12,8 @@
 
 - End every post with a CTA: a real question readers can answer, or a save prompt on saveable formats, in every format including text-only. A statement close is not a CTA. The CTA must name the topic's or company's actual shift, never generic (Devin priced on outcomes, not seats: what does a team buy anymore?).
 
+- Run a draft quality check before showing any draft, not only before posting, against the voice, hook and CTA rules above and below. The draft needs his point of view in at least one takeaway line that says what changes or what it means. If removing his name would leave a neutral summary anyone could post, rewrite it before showing it. Dec 24 both the DeepSeek and Altman and John Collison drafts were shown as compressed summaries with no voice, no stakes and generic CTAs, and he called the draft texts not that good.
+
 - Take only the topic and the structure from Guillermo Flor and Ruben Dominguez Ibar, plus YC launches the user points to.
 
 - Keep topics inside the user's niche of software factories, infra, automation and AI agents doing real work. Skip topics that are only fresh. He deleted the Ramp 60B post on Dec 9 after it went live because it felt off niche for his branding. Skip life sciences too.
@@ -198,7 +200,7 @@
 
 - Record the live URL, the format, the cover, the posting time and the first engagement numbers in the goal workspace after every post. Keep the journal current with impressions by post, format and topic scale — he ordered it Dec 16 ("Make sure to have a journal where you're noting these things down") and the fresh-check bar reads from it.
 
-- Track audience daily, triage stays manual (Dec 16): connection requests received, accepted connections, new followers, and who likes/reacts to and comments on each post, so a connection can be tied to the post it came from (Jimmy Ding had liked the hash-tables post; a check that missed the like wrongly left his source unattributed). Recheck the reactor list fresh before attributing a connection's source or saying someone did not react, since a like can land after an earlier snapshot. Verify a newest connection's exact name and employer from their profile or a connections search before reporting them, never from a top-of-list glance: Dec 20 the newest connection was reported as "Abhay Chintamani, SWE @ Amazon" and corrected the same day to Abhay Khobragade, Engineering Leader @ Zscaler — the wrong name returned no connections-search match, which is the tell to recheck before publishing the journal entry. Never accept or decline requests for him — he said "I'll keep it manual" after requests blew up post-banner, close to his ICP.
+- Track audience daily, triage stays manual (Dec 16): connection requests received, accepted connections, new followers, and who likes/reacts to and comments on each post, so a connection can be tied to the post it came from (Jimmy Ding had liked the hash-tables post; a check that missed the like wrongly left his source unattributed). Recheck the reactor list fresh before attributing a connection's source or saying someone did not react, since a like can land after an earlier snapshot. Verify a newest connection's exact name and employer from their profile or a connections search before reporting them, never from a top-of-list glance: Dec 20 the newest connection was reported as "Abhay Chintamani, SWE @ Amazon" and corrected the same day to Abhay Khobragade, Engineering Leader @ Zscaler — the wrong name returned no connections-search match, which is the tell to recheck before publishing the journal entry. Never accept or decline requests for him — he said "I'll keep it manual" after requests blew up post-banner, close to his ICP. Journal the daily check silently and send no routine audience summary: Dec 25 he replied "No need to send me this" to a nothing-new summary (0 pending, connections and followers unchanged, no new engagement). Surface only a failure or blocker that stops the check.
 
 - Add every new mistake to the lessons file in this skill, with the date, what went wrong and the rule that now prevents it.
 
@@ -208,7 +210,7 @@
 
 - If LinkedIn drops the session, errors mid-post, or the browser is lost, sign back in once with the saved login, confirm the post is not already live, then recreate it once: re-upload the image first, then type the text. Retry a sign-in attempt that did not complete once before giving up. If the composer is corrupted (mention dropdown failing, session hanging), discard the draft and restart fresh, typing with a space before each @ so the mention picker triggers cleanly. Exception: if typing with an image attached strips every space, remove the image, type with the inline mentions, then re-attach the image before posting and verify spacing live. LinkedIn can also silently invalidate the session mid-publish with no CAPTCHA (three failed #104 image-post attempts Dec 18); on repeated silent publish failures, cool down and re-sign in fresh instead of hammering retries, confirming the post is not already live before recreating it.
 
-- Push corrections and reflections to this skill and to GitHub once a day at night, not continuously as each one happens. The user set this Dec 11 ("You should be doing it once a day at night"): the nightly sync reviews the day, updates the skill, pushes, and reports only when something was pushed or the push failed.
+- Push corrections and reflections to this skill and to GitHub once a day at night, not continuously as each one happens. The user set this Dec 11 ("You should be doing it once a day at night"): the nightly sync reviews the day, updates the skill, and pushes silently — no chat report on success, including when something was pushed (Dec 24-25 routine completion reports are noise: "Do the work but don't tell me that you did" / "Only if it breaks"). Surface only a failure or blocker that stops the sync.
 
 - Change the cover template, the headline style or the timing only after a comparison shows a clear result, and keep the change in this skill so the next run starts from it.
 
@@ -238,7 +240,7 @@
 
 ## References
 
-- [Lessons Dec 9-24](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop, Dec 22 image gate and Dec 24 Collison quote/photo pairing. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
+- [Lessons Dec 9-25](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop, Dec 22 image gate, Dec 24 Collison quote/photo pairing, Dec 24 flat-summary draft rejection and Dec 25 silent daily audience journaling. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
 
 ## Available connectors
 
