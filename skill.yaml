@@ -1,6 +1,6 @@
 name: linkedin_posts_tradedvc
 title: LinkedIn Posts with TradedVC Covers
-description: Draft original LinkedIn posts from Flor and Ruben topics and YC launches, build a TradedVC style cover in code, post through the browser, and learn from each post's performance.
+description: Draft original LinkedIn posts from Flor and Ruben topics and YC launches, build a TradedVC style cover in code, post through the API first with the browser as fallback, and learn from each post's performance.
 category: Work and knowledge
 include_in_prompt: true
 skill_improvement:

@@ -100,13 +100,13 @@
 
 - Never use a flat solid colour background and never add abstract decoration such as dots, diamonds or plus marks.
 
-- Put a real company logo lockup at the top left in white, and move it to the top right when a rectangular inset sits at the top left.
+- Put a real company logo lockup in white, top left or top right, varying side per post.
 
 - Render an official SVG logo with cairosvg in the rembg Python environment and recolour dark fills to white before you use it.
 
-- Remove the founder portrait background with rembg u2netp, place the huge cutout off centre, and let it overlap the insets.
+- Remove the founder portrait background with rembg u2netp, place the huge cutout centered and front-facing (see the variance rule below; the old off-centre placement was corrected Dec 25).
 
-- Add one rectangular inset and one large lime ring circle with radius 120 to 150, each holding a real photo or a real data chart, never a generated image.
+- No rectangular inset and no lime-ring circle. User removed both from the template Dec 26: simplify — full-bleed background, founder cutout, logo, headline, subhead only.
 
 - Set the headline in Inter weight 900 at 124px with tracking minus 3 and line height 0.98, with the company name and the key figure in lime, and the subhead in Inter weight 600 at 40px.
 
@@ -118,13 +118,17 @@
 
 - Every draft gets an explicit reader-first image/link decision, stated with the draft: code-built cover, plain real photo, clean chart, reshare embed, or link — or intentional text-only with the reason (opinion/framework). Dec 18 he flagged plain text-only news posts ("They're just fucking plain") and directed thinking from the reader's perspective. Defaulting text-only to move fast was the mistake; text-only is a choice with a stated reason, never the default for news.
 
-- Person-led posts show a real photo of the person; data posts show a clean plain chart that does not look AI-generated, not the cover template restyled. Use big-number inset cards, not charts, inside covers, and measure inset text so nothing clips. Check the background photo for a wrong-brand wall logo and heads behind the founder cutout, and swap a dark portrait on a dark background for a light-background one before rembg turns it into a black rectangle. Never use a product render as a real photo.
+- Person-led posts show a real photo of the person; data posts show a clean plain chart that does not look AI-generated, not the cover template restyled. Check the background photo for a wrong-brand wall logo and heads behind the founder cutout, and swap a dark portrait on a dark background for a light-background one before rembg turns it into a black rectangle. Never use a product render as a real photo.
+
+- Vary cover assets per post, especially repeat companies: never reuse the same founder photo, background and logo side across consecutive covers for one company. Dec 26 he flagged every Nvidia cover using the same Jensen cutout and datacenter background with no variance. Rotate real photos (stage, portrait, product/chip, office) and backgrounds tied to the story within the approved template. Keep the founder centered and front-facing or looking toward the reader/headline; never park them off-center gazing into empty space for fake variance (Dec 26 correction). Founder photos must be sexy/professional: dramatic stage lighting, signature look, holding product, confident energy — never a plain interview headshot (Dec 26: "find sexy photos of Jensen, this one looks plain").
 
 - When adding an entry to the build cover script, anchor the edit on a unique surrounding block, never a bare bracket; a bare-anchor edit Dec 11 inserted the Flora entry inside another function and broke the file.
 
-## Post through the browser
+## Post through the API, browser as fallback
 
-- Post only through the browser signed in as the user, since no LinkedIn scheduler is connected for this lane.
+- User Dec 25, 2026: use the current API access for whatever the API allows; for everything else use his signed-in browser login. He requested Community Management API access for the YappaCall app Dec 25; if approved, regenerate the token with the new scopes and retest stats/comments reads.
+
+- Post through the official LinkedIn API first: `python3 ~/workspace/custom-connectors/custom.linkedin-yappacall-token/bin/linkedin_post.py post <image_or_-> <text_file>`. Token from the user's YappaCall LinkedIn app, generated Dec 25, 2026, valid about 60 days. See `~/workspace/custom-connectors/custom.linkedin-yappacall-token/CONNECTOR.md`. Verified live Dec 25 with the neocloud post. API commentary tags companies with `@[Exact Name](urn:li:organization:ID)` inline at first mention. Verify each organization ID before posting, never plain names, escape other reserved characters like `~`, and verify mentions render clickable live before sending the link. Dec 25 a plain-name API post was deleted by the user for missing tags, then an unescaped `~` made mentions render raw. The helper now auto-escapes reserved characters outside mention syntax. Verified organization IDs: NVIDIA 3608, CoreWeave 36121341, Anthropic 74126343. Add each newly verified ID here.
 
 - Type the approved text paragraph by paragraph, pressing Enter twice at each paragraph break and after EVERY numbered or bulleted list item, because pasting collapses blank lines. Watch chunk joins, which can add an extra newline or drop spaces. Verify on the live post that every gap is exactly one blank line and spacing is single throughout.
 
@@ -240,7 +244,7 @@
 
 ## References
 
-- [Lessons Dec 9-25](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop, Dec 22 image gate, Dec 24 Collison quote/photo pairing, Dec 24 flat-summary draft rejection and Dec 25 silent daily audience journaling. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
+- [Lessons Dec 9-25](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop, Dec 22 image gate, Dec 24 Collison quote/photo pairing, Dec 24 flat-summary draft rejection, Dec 25 silent daily audience journaling, and Dec 25 simplified template, cover variance and API-first posting. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
 
 ## Available connectors
 
